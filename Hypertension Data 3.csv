@@ -1,0 +1,941 @@
+Patient_ID,Gender,Age,BMI,BMI_Weight_Category,Smoking_Status,Alcohol_Status,Diabetes_Status,Cholesterol_Level,Systolic_BP,Diastolic_BP,Treatment_Group,Baseline_BP,BP_Week4,BP_Week8,BP_Week12,Time_to_Event,Event,Response
+1,Male,54,23.8,Healthy Weight,Yes,Yes,No,229,117,74,Placebo,138,134,133,132,84,No,No
+2,Male,44,25.1,Overweight,Yes,No,Yes,173,111,57,Drug A,138,143,131,137,84,No,Yes
+3,Male,58,32.2,Obesity,Yes,Yes,No,220,122,89,Drug A,150,134,119,137,84,No,Yes
+4,Male,48,26.3,Overweight,No,No,No,175,122,85,Drug B,148,155,127,117,84,No,Yes
+5,Female,57,26.5,Overweight,No,Yes,No,185,105,90,Placebo,119,142,164,110,84,No,No
+6,Male,59,32.9,Obesity,No,No,No,206,128,85,Placebo,162,133,135,152,84,No,Yes
+7,Male,44,27.8,Overweight,Yes,Yes,No,197,139,120,Placebo,153,118,145,132,84,No,Yes
+8,Female,45,20.9,Healthy Weight,No,No,Yes,172,141,75,Placebo,179,132,133,134,84,No,Yes
+9,Male,40,23.3,Healthy Weight,Yes,No,No,197,103,84,Drug B,158,165,142,118,84,No,Yes
+10,Female,56,24.2,Healthy Weight,Yes,No,Yes,215,119,93,Drug B,145,133,134,141,84,No,Yes
+11,Female,55,30.9,Obesity,Yes,Yes,Yes,225,111,89,Drug A,184,130,150,148,84,No,Yes
+12,Male,51,27.4,Overweight,No,No,Yes,258,121,73,Placebo,184,148,129,145,34,Yes,Yes
+13,Female,41,27.6,Overweight,No,No,No,231,122,77,Drug B,135,145,116,110,84,No,No
+14,Male,58,26.4,Overweight,Yes,No,Yes,166,108,93,Placebo,156,149,145,120,84,No,Yes
+15,Female,33,23.8,Healthy Weight,No,No,Yes,214,119,71,Placebo,147,137,132,131,84,No,Yes
+16,Female,45,33.1,Obesity,Yes,Yes,No,209,136,61,Drug B,152,153,151,137,84,No,No
+17,Female,45,28,Overweight,No,Yes,No,212,118,84,Drug B,153,126,136,125,67,Yes,No
+18,Male,83,18.1,Under Weight,No,Yes,Yes,223,114,75,Drug B,135,139,151,121,5,Yes,Yes
+19,Male,29,28.8,Overweight,No,No,Yes,229,129,82,Placebo,153,132,139,132,84,No,Yes
+20,Female,69,24.1,Healthy Weight,No,Yes,No,220,123,72,Drug B,171,148,131,121,63,Yes,No
+21,Male,67,21.7,Healthy Weight,No,No,Yes,220,127,79,Drug B,148,142,143,150,84,No,Yes
+22,Female,49,25.1,Overweight,No,Yes,Yes,169,131,66,Drug A,148,153,130,112,66,Yes,Yes
+23,Female,59,21.9,Healthy Weight,No,Yes,Yes,130,115,73,Placebo,167,165,154,135,10,Yes,Yes
+24,Male,43,23.1,Healthy Weight,Yes,No,No,224,115,71,Drug B,161,142,137,110,84,No,Yes
+25,Female,43,23.5,Healthy Weight,Yes,Yes,Yes,222,104,91,Placebo,130,134,113,125,84,No,Yes
+26,Female,53,19.3,Healthy Weight,Yes,Yes,Yes,188,105,96,Placebo,153,130,130,145,48,Yes,Yes
+27,Male,51,29.4,Overweight,Yes,Yes,Yes,197,133,68,Drug B,170,137,117,141,84,No,Yes
+28,Female,48,26.6,Overweight,Yes,No,No,179,116,77,Drug B,167,139,111,116,84,No,Yes
+29,Male,71,21.4,Healthy Weight,No,Yes,Yes,215,119,68,Drug B,155,164,136,115,84,No,No
+30,Male,61,31,Obesity,Yes,No,No,166,113,94,Drug A,159,126,142,131,84,No,Yes
+31,Female,65,27.7,Overweight,No,Yes,Yes,187,112,83,Drug A,136,127,127,120,84,No,Yes
+32,Female,47,24.8,Healthy Weight,No,Yes,No,201,131,80,Placebo,154,135,120,134,84,No,No
+33,Female,38,29.6,Overweight,Yes,No,Yes,219,115,88,Placebo,139,147,128,120,84,No,Yes
+34,Female,72,29.5,Overweight,No,No,Yes,210,107,73,Drug B,145,150,118,114,46,Yes,Yes
+35,Female,56,29.3,Overweight,Yes,Yes,No,223,107,80,Drug A,161,129,143,126,84,No,Yes
+36,Male,40,28.8,Overweight,Yes,No,No,257,126,79,Placebo,136,142,141,118,84,No,Yes
+37,Female,51,28.2,Overweight,No,Yes,Yes,182,95,74,Drug B,153,139,117,141,84,No,Yes
+38,Male,41,25.8,Overweight,Yes,Yes,No,191,124,67,Drug A,155,154,128,127,84,No,Yes
+39,Male,52,24.8,Healthy Weight,No,Yes,Yes,176,99,77,Drug A,151,153,147,130,84,No,No
+40,Male,66,24.5,Healthy Weight,No,No,No,174,113,95,Drug A,172,136,133,144,84,No,Yes
+41,Female,43,23.2,Healthy Weight,No,No,No,300,101,92,Drug A,138,141,135,149,84,No,Yes
+42,Male,52,25.2,Overweight,No,Yes,Yes,197,147,93,Drug A,157,148,140,129,53,Yes,Yes
+43,Male,57,20.9,Healthy Weight,No,Yes,Yes,149,130,94,Placebo,149,120,142,133,25,Yes,Yes
+44,Female,42,34.7,Obesity,Yes,No,No,188,124,67,Drug B,147,136,148,143,84,No,Yes
+45,Male,25,30.8,Obesity,Yes,No,No,216,133,73,Placebo,156,147,143,128,22,Yes,Yes
+46,Female,47,21.5,Healthy Weight,No,No,Yes,197,140,76,Placebo,138,134,120,120,84,No,Yes
+47,Male,37,24.4,Healthy Weight,No,Yes,No,250,96,85,Drug A,134,139,131,140,84,No,No
+48,Female,64,24.1,Healthy Weight,No,No,No,195,108,70,Placebo,144,140,138,115,71,Yes,No
+49,Female,49,29.1,Overweight,Yes,No,No,253,131,82,Drug A,171,131,134,128,84,No,Yes
+50,Male,48,25.7,Overweight,No,Yes,No,232,113,59,Placebo,151,128,111,126,84,No,No
+51,Male,26,27,Overweight,No,Yes,No,215,126,77,Drug A,154,138,127,125,84,No,No
+52,Male,34,25.9,Overweight,Yes,No,No,206,126,68,Placebo,148,136,146,102,84,No,Yes
+53,Female,57,25.8,Overweight,Yes,Yes,No,213,121,71,Drug B,156,150,137,124,84,No,Yes
+54,Male,39,25.1,Overweight,Yes,Yes,Yes,216,120,86,Placebo,164,140,137,125,84,No,Yes
+55,Male,28,32.1,Obesity,Yes,Yes,Yes,171,118,70,Drug A,157,145,133,124,27,Yes,Yes
+56,Female,82,19.8,Healthy Weight,No,No,Yes,182,129,87,Placebo,140,139,142,123,48,Yes,Yes
+57,Female,67,28.3,Overweight,No,Yes,Yes,194,122,78,Drug B,151,147,158,121,70,Yes,Yes
+58,Male,37,26.5,Overweight,Yes,No,Yes,218,95,84,Drug A,159,143,118,131,84,No,Yes
+59,Male,41,26.9,Overweight,Yes,No,Yes,194,120,74,Placebo,157,143,129,136,45,Yes,Yes
+60,Female,53,27.5,Overweight,No,Yes,Yes,193,102,78,Drug B,168,153,133,144,33,Yes,Yes
+61,Male,68,24.7,Healthy Weight,Yes,Yes,Yes,196,111,78,Drug B,163,157,135,134,23,Yes,Yes
+62,Male,51,21.9,Healthy Weight,Yes,Yes,Yes,135,89,80,Placebo,162,144,128,128,84,No,Yes
+63,Male,51,21.7,Healthy Weight,No,Yes,Yes,210,112,91,Drug B,148,142,160,133,84,No,Yes
+64,Male,48,27.8,Overweight,Yes,No,Yes,243,139,74,Placebo,137,138,151,130,84,No,Yes
+65,Male,25,26.2,Overweight,Yes,Yes,No,219,129,68,Placebo,155,144,146,118,84,No,No
+66,Female,43,29.7,Overweight,No,No,Yes,239,130,84,Drug A,149,115,143,137,39,Yes,Yes
+67,Male,38,34.2,Obesity,Yes,Yes,No,169,126,83,Drug A,171,133,137,121,84,No,Yes
+68,Male,57,24,Healthy Weight,No,No,Yes,194,82,74,Drug B,156,147,127,131,84,No,Yes
+69,Female,46,16.8,Under Weight,Yes,No,No,203,124,76,Drug A,146,136,147,109,84,No,Yes
+70,Female,44,30,Obesity,Yes,Yes,No,173,132,75,Placebo,138,130,125,133,84,No,No
+71,Female,42,23.2,Healthy Weight,No,No,Yes,162,99,75,Placebo,143,132,143,141,84,No,Yes
+72,Female,48,23.2,Healthy Weight,No,Yes,No,192,109,109,Drug B,154,143,139,138,9,Yes,No
+73,Female,26,30.1,Obesity,No,No,Yes,202,100,58,Drug A,145,120,147,141,38,Yes,No
+74,Male,65,24.9,Overweight,No,Yes,Yes,280,125,82,Placebo,156,150,128,116,36,Yes,Yes
+75,Male,48,21.1,Healthy Weight,No,No,No,174,119,88,Drug B,146,114,129,128,22,Yes,Yes
+76,Female,61,26.7,Overweight,Yes,Yes,Yes,237,136,72,Drug B,149,134,138,129,60,Yes,Yes
+77,Male,82,25.4,Overweight,Yes,No,Yes,210,117,82,Drug B,141,131,138,137,84,No,Yes
+78,Female,36,26,Overweight,Yes,No,Yes,238,130,76,Placebo,173,125,150,128,54,Yes,Yes
+79,Female,67,27.5,Overweight,Yes,Yes,Yes,197,113,94,Drug A,154,127,140,128,79,Yes,Yes
+80,Male,71,24.5,Healthy Weight,No,No,Yes,168,124,83,Placebo,153,143,137,147,84,No,Yes
+81,Female,76,27.3,Overweight,Yes,No,Yes,179,112,85,Placebo,138,112,147,126,84,No,Yes
+82,Female,43,30.4,Obesity,Yes,Yes,Yes,199,125,81,Drug A,139,124,124,120,31,Yes,Yes
+83,Male,39,27.7,Overweight,No,Yes,No,211,136,91,Drug A,161,138,139,160,84,No,No
+84,Male,54,24.7,Healthy Weight,Yes,No,No,208,108,90,Drug B,145,129,116,125,84,No,Yes
+85,Female,68,30,Obesity,No,No,No,171,112,89,Placebo,171,153,118,131,84,No,No
+86,Female,53,27,Overweight,No,No,Yes,206,130,72,Placebo,157,127,116,135,49,Yes,Yes
+87,Male,46,23.5,Healthy Weight,No,Yes,Yes,217,112,82,Drug B,162,134,128,129,84,No,No
+88,Male,74,31.4,Obesity,No,Yes,Yes,232,116,74,Drug A,142,137,126,138,16,Yes,Yes
+89,Male,20,23.6,Healthy Weight,Yes,Yes,No,170,135,89,Drug A,155,132,141,136,82,Yes,Yes
+90,Male,39,34.7,Obesity,Yes,Yes,No,177,126,100,Placebo,155,128,129,113,84,No,Yes
+91,Female,56,32.1,Obesity,No,No,Yes,186,148,120,Drug B,162,139,127,124,84,No,Yes
+92,Female,32,25.1,Overweight,No,Yes,No,121,113,67,Drug B,156,149,148,125,84,No,No
+93,Male,55,21.9,Healthy Weight,Yes,No,No,212,116,69,Drug A,147,143,153,125,84,No,Yes
+94,Female,39,23.2,Healthy Weight,Yes,Yes,No,211,113,101,Drug B,161,138,147,141,84,No,Yes
+95,Male,42,27,Overweight,No,Yes,Yes,265,116,86,Drug B,160,145,119,145,22,Yes,Yes
+96,Female,39,25,Overweight,Yes,No,No,192,146,75,Drug A,139,150,149,121,84,No,Yes
+97,Female,49,22.2,Healthy Weight,Yes,No,No,194,95,71,Placebo,152,145,134,118,84,No,Yes
+98,Male,43,25.8,Overweight,Yes,No,Yes,190,103,68,Placebo,147,126,143,124,84,No,Yes
+99,Female,61,22.9,Healthy Weight,No,No,No,224,144,70,Placebo,138,137,133,133,84,No,Yes
+100,Female,87,19.3,Healthy Weight,Yes,No,No,191,108,92,Placebo,151,135,133,128,84,No,Yes
+101,Male,51,24.5,Healthy Weight,Yes,Yes,Yes,209,105,82,Drug A,134,142,136,123,10,Yes,Yes
+102,Male,52,29.7,Overweight,No,Yes,No,167,128,52,Drug B,152,144,140,117,84,No,Yes
+103,Female,75,23.7,Healthy Weight,No,No,No,181,112,79,Drug A,143,139,140,127,84,No,Yes
+104,Female,53,28.4,Overweight,Yes,No,Yes,201,143,87,Drug B,161,131,116,131,16,Yes,Yes
+105,Male,37,19.5,Healthy Weight,Yes,No,No,208,117,74,Drug A,179,129,133,136,84,No,Yes
+106,Male,48,25.8,Overweight,Yes,No,Yes,185,138,74,Drug A,139,143,138,121,84,No,Yes
+107,Male,56,28.1,Overweight,No,No,No,177,118,65,Drug A,163,156,141,136,84,No,No
+108,Female,59,27.2,Overweight,Yes,No,No,202,101,90,Drug A,160,131,132,118,84,No,Yes
+109,Female,34,26.4,Overweight,No,Yes,No,298,126,87,Placebo,149,135,127,125,84,No,No
+110,Male,75,23.4,Healthy Weight,Yes,No,No,188,90,80,Placebo,145,144,120,135,84,No,Yes
+111,Male,71,22.6,Healthy Weight,No,Yes,Yes,182,115,88,Drug B,169,133,127,123,84,No,No
+112,Male,58,21.9,Healthy Weight,No,Yes,No,177,83,75,Drug A,126,141,134,122,11,Yes,Yes
+113,Male,47,22.2,Healthy Weight,Yes,No,Yes,226,145,65,Drug A,133,131,142,130,5,Yes,Yes
+114,Male,32,25,Overweight,Yes,Yes,No,177,126,69,Placebo,148,150,117,128,84,No,No
+115,Female,40,23.4,Healthy Weight,Yes,No,Yes,204,142,80,Placebo,188,155,141,123,21,Yes,Yes
+116,Male,75,26.9,Overweight,No,No,No,204,97,88,Drug B,149,134,132,124,84,No,Yes
+117,Female,46,26.3,Overweight,Yes,Yes,Yes,154,83,85,Placebo,145,134,135,121,84,No,Yes
+118,Male,57,22.2,Healthy Weight,Yes,Yes,No,195,127,92,Drug B,154,143,130,133,84,No,Yes
+119,Female,42,25.7,Overweight,Yes,Yes,No,127,133,86,Drug B,131,148,132,155,55,Yes,Yes
+120,Male,59,31.8,Obesity,Yes,No,No,222,101,76,Placebo,156,136,124,138,81,Yes,No
+121,Male,63,27.8,Overweight,Yes,No,No,216,122,78,Placebo,149,135,140,128,84,No,Yes
+122,Female,68,26.2,Overweight,Yes,Yes,Yes,215,121,80,Placebo,156,133,122,135,84,No,Yes
+123,Male,80,17.8,Under Weight,Yes,Yes,No,198,117,75,Placebo,138,110,125,127,24,Yes,Yes
+124,Male,36,30.5,Obesity,Yes,No,No,197,108,76,Drug A,142,138,125,137,84,No,Yes
+125,Female,59,20.2,Healthy Weight,No,Yes,Yes,239,116,72,Placebo,141,140,131,136,84,No,Yes
+126,Male,61,29,Overweight,Yes,Yes,Yes,153,122,65,Drug B,166,127,130,129,84,No,Yes
+127,Male,41,33.6,Obesity,Yes,No,Yes,214,111,96,Placebo,169,145,127,131,82,Yes,Yes
+128,Female,65,20.2,Healthy Weight,Yes,Yes,No,134,125,86,Drug B,148,116,132,137,52,Yes,No
+129,Male,56,28.8,Overweight,No,No,No,233,130,77,Placebo,146,151,118,130,84,No,Yes
+130,Female,57,25,Overweight,Yes,Yes,Yes,155,128,86,Placebo,146,120,136,127,84,No,Yes
+131,Male,68,19.7,Healthy Weight,No,No,Yes,200,124,93,Placebo,151,114,142,124,84,No,Yes
+132,Female,49,19.9,Healthy Weight,Yes,Yes,Yes,215,140,69,Drug B,151,131,121,133,84,No,Yes
+133,Female,60,19.6,Healthy Weight,Yes,No,Yes,207,98,89,Placebo,153,142,119,129,84,No,Yes
+134,Male,46,23.9,Healthy Weight,Yes,Yes,Yes,155,126,68,Drug A,141,132,160,126,84,No,Yes
+135,Female,52,20.2,Healthy Weight,No,Yes,Yes,230,143,85,Placebo,140,133,138,132,84,No,Yes
+136,Male,93,28.8,Overweight,Yes,Yes,No,187,119,83,Placebo,164,144,136,122,22,Yes,Yes
+137,Female,37,34.4,Obesity,No,No,No,201,113,80,Placebo,143,127,133,122,84,No,Yes
+138,Male,60,20.9,Healthy Weight,No,No,Yes,207,117,67,Drug A,154,139,140,144,84,No,Yes
+139,Male,93,29.2,Overweight,Yes,Yes,No,253,105,77,Drug A,149,146,135,121,84,No,Yes
+140,Female,47,29.1,Overweight,Yes,Yes,No,134,97,85,Drug B,139,160,129,133,84,No,No
+141,Male,76,27.3,Overweight,No,Yes,Yes,206,103,100,Placebo,157,146,130,120,84,No,No
+142,Male,32,22,Healthy Weight,Yes,No,Yes,212,146,69,Drug B,152,161,131,128,84,No,Yes
+143,Male,57,25.5,Overweight,No,No,Yes,282,142,63,Drug A,167,145,131,134,77,Yes,Yes
+144,Female,34,24.9,Overweight,No,Yes,No,199,122,69,Drug A,151,140,127,120,14,Yes,No
+145,Male,28,28.3,Overweight,No,No,No,166,82,76,Drug A,146,113,147,136,84,No,Yes
+146,Female,37,24.5,Healthy Weight,Yes,Yes,Yes,240,100,74,Drug A,153,125,136,132,84,No,Yes
+147,Male,34,29.9,Obesity,Yes,Yes,No,157,91,66,Placebo,136,136,126,127,84,No,Yes
+148,Male,43,24.5,Healthy Weight,No,Yes,No,239,88,60,Placebo,140,149,142,132,84,No,No
+149,Male,37,30.2,Obesity,No,Yes,No,137,120,98,Drug A,156,136,139,131,84,No,Yes
+150,Male,50,21.8,Healthy Weight,Yes,No,Yes,156,102,80,Drug A,146,147,133,122,84,No,Yes
+151,Female,60,21,Healthy Weight,No,Yes,No,210,84,72,Drug A,149,127,139,116,84,No,Yes
+152,Female,36,39,Obesity,No,No,No,155,123,74,Drug B,149,137,125,131,84,No,Yes
+153,Female,51,24.3,Healthy Weight,No,No,No,246,127,99,Drug B,142,143,133,120,84,No,Yes
+154,Male,52,28.5,Overweight,No,Yes,No,231,148,73,Drug B,154,141,122,114,84,No,No
+155,Male,56,24.1,Healthy Weight,Yes,No,No,197,119,95,Placebo,159,132,131,121,22,Yes,Yes
+156,Male,34,28.1,Overweight,No,No,Yes,207,114,93,Placebo,135,144,137,133,84,No,Yes
+157,Female,58,27.5,Overweight,Yes,No,No,231,117,84,Placebo,168,139,125,140,84,No,Yes
+158,Female,85,25.1,Overweight,Yes,Yes,Yes,158,115,83,Drug A,155,139,133,132,84,No,Yes
+159,Male,52,26.3,Overweight,Yes,No,Yes,221,120,54,Drug B,166,117,115,120,9,Yes,Yes
+160,Male,46,25.9,Overweight,Yes,No,No,170,93,80,Drug A,139,132,130,126,47,Yes,Yes
+161,Female,90,34.5,Obesity,Yes,No,Yes,171,121,68,Placebo,152,122,148,141,22,Yes,Yes
+162,Male,62,23,Healthy Weight,No,No,No,204,121,75,Drug B,149,121,122,135,84,No,No
+163,Male,56,21.6,Healthy Weight,Yes,No,Yes,204,146,86,Drug A,159,134,122,138,84,No,Yes
+164,Female,74,26.2,Overweight,No,Yes,Yes,176,105,62,Placebo,143,138,133,140,84,No,Yes
+165,Male,75,27.2,Overweight,No,No,No,158,127,75,Drug B,150,143,141,134,84,No,Yes
+166,Female,30,27.7,Overweight,Yes,No,Yes,189,120,70,Drug A,129,153,149,141,84,No,Yes
+167,Male,60,24.2,Healthy Weight,No,Yes,No,188,115,68,Placebo,141,145,164,120,84,No,No
+168,Female,42,21.7,Healthy Weight,Yes,Yes,Yes,273,127,75,Drug B,152,152,144,133,84,No,Yes
+169,Male,43,31.1,Obesity,Yes,Yes,Yes,213,145,93,Drug A,142,134,142,127,22,Yes,Yes
+170,Male,38,24.6,Healthy Weight,No,No,No,350,100,88,Drug B,149,136,157,132,84,No,Yes
+171,Female,62,25.1,Overweight,No,No,Yes,225,114,86,Placebo,157,140,133,135,84,No,Yes
+172,Male,37,25.2,Overweight,Yes,Yes,Yes,212,100,70,Drug B,164,120,138,124,0,Yes,Yes
+173,Female,70,30.4,Obesity,Yes,Yes,Yes,210,114,83,Drug B,140,130,119,126,83,Yes,No
+174,Female,59,26.3,Overweight,Yes,No,Yes,180,111,81,Placebo,146,152,115,120,84,No,Yes
+175,Male,20,29,Overweight,No,Yes,Yes,227,109,83,Drug A,167,133,155,129,84,No,Yes
+176,Male,70,26.9,Overweight,No,Yes,No,138,132,85,Drug A,146,140,130,138,5,Yes,No
+177,Female,42,24.7,Healthy Weight,No,No,Yes,174,118,82,Drug A,175,134,124,125,84,No,Yes
+178,Male,98,22.4,Healthy Weight,Yes,Yes,No,233,148,82,Placebo,152,145,142,137,51,Yes,No
+179,Female,59,20.8,Healthy Weight,Yes,Yes,No,196,127,93,Drug B,140,143,132,126,84,No,Yes
+180,Female,46,34,Obesity,Yes,No,No,217,127,79,Drug B,152,155,135,144,84,No,Yes
+181,Female,85,28.4,Overweight,No,Yes,No,151,126,71,Drug B,142,138,145,130,84,No,No
+182,Male,80,21,Healthy Weight,Yes,No,Yes,205,119,76,Placebo,167,129,135,123,84,No,Yes
+183,Female,57,23.6,Healthy Weight,Yes,No,No,259,122,79,Drug B,140,142,129,131,84,No,Yes
+184,Female,26,21.3,Healthy Weight,No,Yes,Yes,168,114,66,Drug A,154,148,134,120,84,No,Yes
+185,Male,44,34.8,Obesity,No,Yes,No,216,100,64,Drug B,157,167,126,137,84,No,No
+186,Female,55,31.2,Obesity,No,Yes,No,229,102,72,Placebo,141,134,136,121,1,Yes,No
+187,Male,36,24.9,Overweight,No,No,No,150,94,86,Drug B,160,136,125,143,84,No,Yes
+188,Female,36,28.2,Overweight,Yes,Yes,Yes,216,108,101,Drug B,141,151,150,109,9,Yes,Yes
+189,Female,38,24.3,Healthy Weight,No,No,No,215,125,78,Drug A,158,155,108,119,84,No,Yes
+190,Male,73,22.8,Healthy Weight,Yes,No,Yes,243,121,74,Placebo,138,148,130,123,84,No,Yes
+191,Female,64,23.6,Healthy Weight,No,Yes,Yes,206,119,77,Placebo,163,133,157,143,84,No,Yes
+192,Male,32,32.6,Obesity,No,No,Yes,193,100,92,Placebo,144,128,132,129,84,No,Yes
+193,Male,47,25.8,Overweight,Yes,No,Yes,197,135,77,Drug A,154,147,140,134,84,No,Yes
+194,Male,34,26.5,Overweight,Yes,Yes,Yes,167,131,73,Drug A,152,141,139,137,84,No,Yes
+195,Male,60,27,Overweight,Yes,Yes,Yes,218,116,77,Drug A,145,145,138,132,57,Yes,Yes
+196,Male,45,30.9,Obesity,Yes,Yes,Yes,186,118,80,Drug A,153,133,141,140,12,Yes,Yes
+197,Male,69,23.9,Healthy Weight,Yes,Yes,Yes,202,132,111,Placebo,135,162,157,134,84,No,No
+198,Female,65,22,Healthy Weight,No,No,No,215,131,96,Drug A,148,148,145,137,84,No,Yes
+199,Female,21,32.7,Obesity,Yes,No,Yes,201,73,86,Drug A,160,136,137,115,84,No,Yes
+200,Female,41,24.2,Healthy Weight,Yes,Yes,No,155,139,96,Drug B,124,148,155,119,84,No,Yes
+201,Female,31,23.1,Healthy Weight,Yes,No,No,224,125,68,Drug A,132,125,141,108,84,No,Yes
+202,Male,48,21.1,Healthy Weight,No,Yes,No,184,111,67,Drug B,136,138,142,127,84,No,No
+203,Male,29,23.7,Healthy Weight,Yes,No,No,189,128,83,Placebo,155,138,137,120,84,No,Yes
+204,Male,62,28.5,Overweight,Yes,Yes,Yes,175,148,93,Drug B,138,151,143,133,84,No,Yes
+205,Male,67,28.8,Overweight,No,No,Yes,217,113,63,Placebo,142,112,136,132,9,Yes,Yes
+206,Female,30,24.5,Healthy Weight,Yes,No,No,196,109,72,Placebo,145,129,135,127,84,No,No
+207,Female,42,26.2,Overweight,No,No,No,191,105,98,Drug A,160,143,128,124,84,No,Yes
+208,Male,64,23.2,Healthy Weight,No,Yes,No,211,133,64,Drug A,137,157,157,124,84,No,No
+209,Female,56,23.1,Healthy Weight,Yes,No,Yes,165,111,77,Drug A,164,133,129,130,84,No,Yes
+210,Male,39,29.5,Overweight,No,No,Yes,184,126,82,Placebo,155,143,131,143,84,No,Yes
+211,Female,49,21.9,Healthy Weight,No,Yes,Yes,166,124,77,Placebo,154,128,150,122,84,No,Yes
+212,Male,63,33.8,Obesity,Yes,Yes,No,192,98,86,Drug B,140,128,135,129,84,No,Yes
+213,Female,29,25.6,Overweight,Yes,No,Yes,212,124,94,Placebo,173,131,148,131,81,Yes,Yes
+214,Female,54,26.9,Overweight,Yes,Yes,No,210,109,84,Drug A,148,156,128,138,84,No,Yes
+215,Female,25,23,Healthy Weight,No,No,No,194,111,80,Drug B,128,151,135,128,84,No,Yes
+216,Female,30,23.7,Healthy Weight,No,Yes,Yes,220,133,76,Drug A,148,147,132,136,84,No,Yes
+217,Female,65,20.7,Healthy Weight,No,No,No,161,104,66,Drug A,127,153,124,115,84,No,Yes
+218,Female,29,25.3,Overweight,No,Yes,Yes,244,147,80,Placebo,146,135,132,137,79,Yes,Yes
+219,Male,24,27.7,Overweight,No,Yes,Yes,142,111,83,Drug B,145,149,128,131,8,Yes,Yes
+220,Male,37,27.3,Overweight,Yes,Yes,No,211,119,81,Drug B,158,143,144,119,84,No,No
+221,Female,27,22.9,Healthy Weight,Yes,Yes,No,174,121,78,Placebo,162,127,132,107,84,No,Yes
+222,Male,52,22.8,Healthy Weight,No,Yes,No,267,119,65,Drug B,141,130,134,126,74,Yes,No
+223,Female,40,24,Healthy Weight,Yes,Yes,Yes,166,107,80,Drug A,160,141,126,137,84,No,Yes
+224,Female,59,32,Obesity,Yes,No,Yes,227,128,105,Drug B,167,142,137,133,21,Yes,Yes
+225,Female,53,21.5,Healthy Weight,No,Yes,Yes,197,150,86,Drug B,141,136,117,126,23,Yes,Yes
+226,Male,38,25.3,Overweight,Yes,No,No,205,120,67,Drug A,142,128,103,131,84,No,Yes
+227,Male,43,33.6,Obesity,Yes,No,Yes,208,105,84,Drug A,158,115,156,132,84,No,Yes
+228,Female,51,25.6,Overweight,No,No,No,229,120,87,Placebo,152,145,143,122,84,No,Yes
+229,Male,39,20.6,Healthy Weight,No,No,Yes,139,116,92,Drug A,157,136,142,131,84,No,Yes
+230,Female,37,23.3,Healthy Weight,Yes,No,Yes,222,138,70,Drug B,167,147,110,131,83,Yes,Yes
+231,Female,72,27.9,Overweight,No,No,Yes,217,106,76,Drug A,155,121,142,123,84,No,Yes
+232,Female,45,24.5,Healthy Weight,No,Yes,No,153,116,89,Drug B,163,125,141,132,31,Yes,No
+233,Female,67,23.8,Healthy Weight,Yes,Yes,Yes,153,135,75,Drug A,157,139,134,133,84,No,Yes
+234,Male,53,24.6,Healthy Weight,No,No,No,186,123,62,Drug A,155,123,144,135,84,No,Yes
+235,Female,58,26.4,Overweight,Yes,Yes,No,218,138,80,Drug A,155,116,147,137,84,No,Yes
+236,Male,35,32.4,Obesity,Yes,No,Yes,187,95,82,Placebo,165,149,134,134,13,Yes,Yes
+237,Male,50,25.6,Overweight,No,No,Yes,176,109,69,Placebo,138,151,156,133,84,No,Yes
+238,Female,48,30.3,Obesity,No,Yes,Yes,154,109,70,Drug A,137,128,146,129,84,No,Yes
+239,Female,29,28.5,Overweight,No,Yes,No,159,118,81,Drug B,157,137,148,134,84,No,Yes
+240,Male,43,25.5,Overweight,No,No,No,186,101,82,Placebo,149,126,132,117,84,No,Yes
+241,Male,46,19.9,Healthy Weight,Yes,Yes,No,189,112,82,Drug A,151,144,134,137,84,No,Yes
+242,Male,53,23.9,Healthy Weight,Yes,No,No,218,92,68,Placebo,159,140,125,125,84,No,Yes
+243,Female,44,24,Healthy Weight,Yes,No,Yes,151,129,70,Drug A,159,130,139,153,84,No,Yes
+244,Male,61,26.2,Overweight,No,Yes,Yes,169,114,78,Drug A,147,131,138,124,84,No,Yes
+245,Female,60,31.2,Obesity,Yes,Yes,No,220,124,85,Placebo,146,127,136,101,84,No,Yes
+246,Female,19,35.2,Obesity,Yes,Yes,No,225,118,90,Drug A,151,145,128,144,84,No,Yes
+247,Female,33,32.2,Obesity,Yes,Yes,No,186,129,76,Placebo,163,147,132,124,84,No,No
+248,Male,27,25.5,Overweight,Yes,Yes,Yes,210,126,94,Drug A,155,145,157,136,84,No,Yes
+249,Male,44,19,Healthy Weight,No,Yes,Yes,204,93,78,Drug B,167,130,125,132,4,Yes,No
+250,Female,78,24.4,Healthy Weight,Yes,No,No,165,101,86,Drug A,150,119,131,141,84,No,Yes
+251,Female,55,26.4,Overweight,No,No,No,181,106,78,Drug B,164,146,120,121,84,No,Yes
+252,Male,31,29.4,Overweight,No,No,Yes,240,92,97,Placebo,161,138,121,118,1,Yes,Yes
+253,Female,57,29.9,Obesity,Yes,No,No,173,88,96,Drug B,157,140,132,141,84,No,Yes
+254,Female,45,28.7,Overweight,No,Yes,No,171,135,81,Drug A,155,152,131,120,28,Yes,Yes
+255,Female,52,20.4,Healthy Weight,Yes,Yes,Yes,147,119,96,Drug B,147,129,128,115,84,No,Yes
+256,Male,52,29.4,Overweight,Yes,Yes,Yes,243,118,65,Drug A,149,154,126,138,21,Yes,Yes
+257,Female,27,24.2,Healthy Weight,Yes,No,No,193,115,106,Drug B,153,135,133,129,84,No,Yes
+258,Male,64,26.3,Overweight,No,Yes,Yes,198,128,91,Drug A,161,138,131,133,58,Yes,Yes
+259,Male,44,27.7,Overweight,No,Yes,Yes,194,125,75,Placebo,149,145,121,126,26,Yes,No
+260,Male,28,26.1,Overweight,Yes,Yes,No,186,119,90,Drug B,149,138,123,124,84,No,Yes
+261,Female,26,19.3,Healthy Weight,Yes,Yes,No,188,126,87,Placebo,144,129,113,147,84,No,Yes
+262,Female,64,28.9,Overweight,No,Yes,No,213,136,75,Drug A,148,137,116,118,33,Yes,Yes
+263,Male,63,27.5,Overweight,Yes,No,Yes,187,97,95,Placebo,149,109,127,136,84,No,Yes
+264,Female,40,24.9,Overweight,Yes,No,No,209,130,88,Placebo,122,134,124,136,84,No,No
+265,Male,57,26.5,Overweight,No,No,Yes,218,135,66,Placebo,134,145,122,124,84,No,Yes
+266,Female,57,26.5,Overweight,Yes,No,No,184,118,87,Placebo,149,138,157,145,84,No,No
+267,Male,75,26.9,Overweight,Yes,No,Yes,169,116,76,Drug A,147,148,154,123,84,No,Yes
+268,Male,58,32.6,Obesity,No,No,Yes,133,128,90,Placebo,136,146,163,130,84,No,Yes
+269,Male,79,25.1,Overweight,No,Yes,No,175,100,75,Placebo,126,148,144,134,84,No,No
+270,Female,61,30.7,Obesity,No,Yes,No,229,122,78,Drug A,158,119,124,136,60,Yes,No
+271,Male,65,30.2,Obesity,Yes,Yes,No,183,126,68,Placebo,171,140,123,147,84,No,No
+272,Male,49,30.6,Obesity,Yes,Yes,No,235,120,82,Placebo,150,160,130,123,84,No,No
+273,Female,82,23.7,Healthy Weight,No,No,Yes,284,120,73,Drug B,168,134,149,113,84,No,Yes
+274,Male,61,34,Obesity,Yes,Yes,No,183,115,98,Drug A,151,145,142,139,84,No,No
+275,Male,69,26.3,Overweight,No,No,No,176,128,87,Drug A,151,142,145,114,84,No,Yes
+276,Male,55,33.5,Obesity,Yes,Yes,No,210,108,66,Drug B,154,147,133,117,84,No,No
+277,Female,69,20.6,Healthy Weight,Yes,Yes,Yes,206,133,66,Placebo,140,137,118,136,84,No,Yes
+278,Male,50,26.1,Overweight,Yes,Yes,No,350,104,79,Placebo,149,132,139,129,84,No,No
+279,Male,62,31,Obesity,Yes,No,No,229,124,77,Drug A,161,141,133,138,25,Yes,Yes
+280,Female,69,23,Healthy Weight,No,No,No,199,157,73,Drug A,146,138,159,139,84,No,Yes
+281,Female,57,22.2,Healthy Weight,No,No,No,188,120,84,Drug B,136,140,145,134,84,No,Yes
+282,Male,53,21.8,Healthy Weight,Yes,Yes,No,207,100,86,Drug B,154,145,132,136,57,Yes,Yes
+283,Female,42,24.3,Healthy Weight,No,No,Yes,249,111,66,Drug A,155,131,114,131,45,Yes,Yes
+284,Female,36,27.3,Overweight,No,No,No,134,109,78,Drug B,158,154,132,147,84,No,Yes
+285,Male,32,17.9,Under Weight,Yes,No,No,206,132,83,Drug B,135,166,146,131,84,No,Yes
+286,Female,63,26.8,Overweight,No,Yes,No,179,100,99,Drug B,151,158,139,138,84,No,No
+287,Male,30,30.9,Obesity,No,No,No,187,111,87,Drug B,139,135,138,121,84,No,Yes
+288,Male,59,34.2,Obesity,Yes,Yes,No,176,135,73,Drug A,150,118,146,130,84,No,Yes
+289,Male,41,31.2,Obesity,No,No,Yes,162,114,82,Drug B,166,141,133,110,84,No,Yes
+290,Male,65,29,Overweight,Yes,No,No,175,124,86,Drug B,144,151,131,131,84,No,Yes
+291,Male,63,19.1,Healthy Weight,Yes,Yes,No,250,126,79,Placebo,159,149,132,115,84,No,Yes
+292,Male,40,23.6,Healthy Weight,No,Yes,Yes,165,120,87,Placebo,141,125,143,129,84,No,Yes
+293,Male,43,24.6,Healthy Weight,Yes,Yes,No,186,127,82,Drug A,144,127,132,128,84,No,Yes
+294,Male,36,28.8,Overweight,Yes,No,No,157,115,85,Drug B,155,142,143,140,84,No,Yes
+295,Male,21,25.6,Overweight,Yes,Yes,Yes,230,136,69,Drug A,142,148,121,124,84,No,Yes
+296,Male,65,21,Healthy Weight,Yes,No,Yes,233,146,83,Drug B,130,150,121,123,84,No,Yes
+297,Female,54,32.7,Obesity,No,Yes,Yes,215,102,83,Drug A,165,150,136,110,84,No,Yes
+298,Male,72,29.6,Overweight,No,Yes,No,231,145,78,Drug B,154,128,143,136,84,No,No
+299,Female,52,26.9,Overweight,No,No,No,152,96,84,Placebo,143,124,131,141,84,No,Yes
+300,Male,40,20.6,Healthy Weight,Yes,No,No,243,152,99,Placebo,173,146,104,145,84,No,Yes
+301,Male,45,28.6,Overweight,No,Yes,No,210,116,74,Drug A,191,150,139,126,84,No,No
+302,Female,34,23.9,Healthy Weight,Yes,No,No,230,116,91,Drug A,152,144,125,120,84,No,Yes
+303,Female,69,28.7,Overweight,Yes,No,Yes,176,136,75,Placebo,160,127,139,132,84,No,Yes
+304,Female,51,25.8,Overweight,Yes,Yes,Yes,224,101,91,Drug A,165,159,151,137,84,No,Yes
+305,Male,73,28.5,Overweight,Yes,Yes,No,148,111,83,Drug A,142,136,130,115,19,Yes,Yes
+306,Female,46,31.3,Obesity,No,Yes,No,198,117,89,Drug A,146,161,143,114,84,No,No
+307,Female,74,30.1,Obesity,No,No,No,198,95,95,Drug A,141,154,139,135,84,No,Yes
+308,Female,35,21.2,Healthy Weight,Yes,No,No,202,114,92,Placebo,157,144,122,107,84,No,Yes
+309,Male,35,23.1,Healthy Weight,No,No,Yes,201,132,64,Drug A,147,139,140,113,84,No,Yes
+310,Female,56,32.1,Obesity,Yes,No,No,153,122,91,Drug B,147,128,149,133,84,No,Yes
+311,Male,47,27.5,Overweight,No,Yes,Yes,147,115,99,Drug A,149,133,155,139,84,No,Yes
+312,Female,55,17.8,Under Weight,Yes,Yes,No,155,123,76,Drug B,128,139,122,126,84,No,Yes
+313,Female,53,20.5,Healthy Weight,Yes,No,No,153,106,78,Drug A,160,143,141,142,84,No,Yes
+314,Female,45,25.2,Overweight,Yes,No,No,195,118,70,Drug A,133,140,129,124,84,No,Yes
+315,Female,32,29.5,Overweight,No,Yes,Yes,171,101,77,Drug A,147,138,141,128,84,No,Yes
+316,Male,36,25.6,Overweight,Yes,No,No,184,143,74,Drug A,145,142,133,143,84,No,Yes
+317,Female,27,28.5,Overweight,No,No,No,181,125,70,Drug B,147,134,132,129,56,Yes,Yes
+318,Female,50,29.8,Overweight,Yes,No,No,164,123,92,Drug B,168,134,143,130,60,Yes,No
+319,Female,59,32.7,Obesity,No,No,No,198,89,89,Placebo,143,123,143,121,54,Yes,No
+320,Male,68,26.2,Overweight,No,Yes,Yes,197,102,70,Drug A,141,150,138,131,84,No,Yes
+321,Male,40,25.8,Overweight,Yes,Yes,No,182,121,82,Drug A,132,141,140,124,84,No,Yes
+322,Female,60,19,Healthy Weight,Yes,Yes,No,214,114,91,Placebo,140,139,139,112,84,No,Yes
+323,Female,29,26.4,Overweight,Yes,Yes,Yes,211,131,94,Placebo,136,131,138,120,84,No,Yes
+324,Male,42,23.7,Healthy Weight,Yes,Yes,Yes,176,136,72,Placebo,155,137,136,128,16,Yes,No
+325,Female,56,22.1,Healthy Weight,No,No,No,172,103,89,Drug A,140,127,145,132,84,No,Yes
+326,Female,28,25.3,Overweight,Yes,Yes,No,230,117,76,Drug B,154,127,143,141,84,No,No
+327,Male,58,30.1,Obesity,No,Yes,No,261,148,97,Drug A,148,117,144,130,84,No,No
+328,Female,44,18,Under Weight,No,No,No,173,130,70,Placebo,133,152,147,129,84,No,Yes
+329,Female,39,24.3,Healthy Weight,No,Yes,Yes,228,135,93,Drug B,141,142,141,141,11,Yes,Yes
+330,Male,37,26.5,Overweight,Yes,No,No,225,108,69,Drug B,161,127,133,154,64,Yes,Yes
+331,Female,50,22.4,Healthy Weight,No,No,Yes,217,135,72,Drug A,161,154,123,129,84,No,Yes
+332,Female,55,27.3,Overweight,Yes,Yes,No,243,95,79,Placebo,174,147,130,142,31,Yes,Yes
+333,Female,57,27.6,Overweight,Yes,Yes,Yes,203,115,82,Drug B,150,149,125,135,84,No,Yes
+334,Male,34,25.9,Overweight,Yes,No,Yes,173,111,96,Placebo,132,137,132,129,60,Yes,Yes
+335,Male,40,16.1,Under Weight,No,No,No,195,142,69,Placebo,141,135,129,111,84,No,No
+336,Female,40,36.3,Obesity,No,No,No,204,115,57,Drug A,155,139,133,120,84,No,Yes
+337,Male,59,25.2,Overweight,No,Yes,Yes,157,114,66,Drug A,173,145,124,124,84,No,Yes
+338,Male,59,28.6,Overweight,Yes,No,Yes,220,109,81,Drug B,151,150,128,119,84,No,Yes
+339,Male,82,27.1,Overweight,Yes,Yes,Yes,162,121,85,Placebo,164,159,139,118,84,No,Yes
+340,Male,61,30.1,Obesity,No,Yes,Yes,182,128,67,Drug A,159,134,137,126,84,No,Yes
+341,Male,41,29.3,Overweight,Yes,No,Yes,210,97,86,Drug B,136,128,131,140,84,No,Yes
+342,Female,39,25.2,Overweight,Yes,No,Yes,217,118,82,Placebo,148,141,146,121,84,No,Yes
+343,Male,75,27.5,Overweight,No,No,No,234,143,84,Drug A,166,176,117,131,84,No,Yes
+344,Male,48,22.2,Healthy Weight,Yes,No,Yes,177,113,84,Drug A,161,135,140,128,84,No,Yes
+345,Female,68,29.4,Overweight,Yes,No,No,216,107,76,Drug B,156,154,152,138,84,No,Yes
+346,Female,59,24.2,Healthy Weight,Yes,Yes,Yes,233,129,84,Drug B,156,137,131,130,34,Yes,Yes
+347,Male,65,35.7,Obesity,Yes,No,No,214,129,86,Drug A,144,134,139,128,84,No,Yes
+348,Female,45,19.4,Healthy Weight,No,No,No,201,99,63,Drug A,134,131,129,124,84,No,Yes
+349,Male,33,24.1,Healthy Weight,Yes,Yes,Yes,206,146,91,Drug B,166,137,135,139,64,Yes,Yes
+350,Male,57,29.3,Overweight,No,No,No,161,123,70,Drug B,133,160,144,141,84,No,Yes
+351,Female,63,28,Overweight,Yes,Yes,Yes,203,146,89,Placebo,139,144,125,130,84,No,Yes
+352,Female,75,22,Healthy Weight,No,No,Yes,209,122,71,Drug A,135,150,141,130,84,No,Yes
+353,Male,51,26.6,Overweight,No,No,No,193,117,97,Drug A,143,165,140,159,84,No,Yes
+354,Male,33,25.9,Overweight,No,No,Yes,155,149,86,Drug B,136,149,144,129,84,No,Yes
+355,Male,57,18.8,Healthy Weight,No,No,No,198,108,93,Drug A,157,123,149,114,84,No,Yes
+356,Male,47,26.1,Overweight,No,No,Yes,193,132,77,Drug A,155,128,143,116,84,No,Yes
+357,Female,66,26.8,Overweight,No,No,Yes,149,103,71,Placebo,155,121,123,121,84,No,Yes
+358,Male,41,26.7,Overweight,No,Yes,No,200,125,70,Drug B,155,106,137,145,84,No,No
+359,Male,39,21.8,Healthy Weight,No,Yes,No,221,138,86,Drug B,157,155,131,147,84,No,No
+360,Male,27,27.9,Overweight,No,Yes,No,156,152,84,Drug A,158,134,135,134,6,Yes,Yes
+361,Female,32,27.8,Overweight,No,No,No,229,116,86,Drug B,148,154,138,125,7,Yes,Yes
+362,Male,60,24.3,Healthy Weight,No,Yes,Yes,212,88,72,Placebo,159,138,134,123,84,No,Yes
+363,Female,61,27.4,Overweight,Yes,Yes,No,196,98,89,Drug B,136,144,139,121,4,Yes,Yes
+364,Male,35,23.4,Healthy Weight,No,Yes,Yes,199,122,89,Placebo,144,143,122,125,84,No,Yes
+365,Female,48,17.4,Under Weight,Yes,Yes,Yes,180,109,64,Drug A,137,131,130,124,84,No,Yes
+366,Female,57,29.5,Overweight,Yes,Yes,Yes,222,132,71,Drug A,163,149,153,135,60,Yes,Yes
+367,Female,63,22.7,Healthy Weight,Yes,No,Yes,211,133,88,Drug B,165,147,142,138,84,No,Yes
+368,Female,56,23.7,Healthy Weight,No,Yes,No,166,170,88,Placebo,159,137,124,146,84,No,No
+369,Male,57,32,Obesity,Yes,Yes,No,186,106,98,Drug B,135,125,121,106,84,No,Yes
+370,Female,53,22.9,Healthy Weight,Yes,Yes,No,187,105,77,Drug A,155,148,124,135,84,No,Yes
+371,Female,35,29.4,Overweight,No,No,Yes,240,113,92,Drug A,164,157,141,127,61,Yes,Yes
+372,Female,53,21,Healthy Weight,No,No,No,157,114,90,Drug B,152,157,140,127,50,Yes,Yes
+373,Female,65,24.6,Healthy Weight,Yes,Yes,No,178,135,84,Placebo,143,150,129,114,42,Yes,Yes
+374,Female,40,25.7,Overweight,Yes,No,Yes,174,102,72,Drug A,137,134,131,130,84,No,Yes
+375,Female,65,21.3,Healthy Weight,No,No,Yes,233,117,94,Drug A,142,134,146,122,19,Yes,Yes
+376,Male,58,23.5,Healthy Weight,Yes,Yes,Yes,267,127,84,Drug B,159,133,132,134,84,No,Yes
+377,Male,53,25.9,Overweight,No,No,No,207,137,81,Drug B,145,135,134,119,84,No,Yes
+378,Male,76,19.4,Healthy Weight,No,No,Yes,159,114,80,Drug A,166,143,133,122,84,No,Yes
+379,Female,51,24.6,Healthy Weight,No,No,No,165,138,87,Drug A,157,118,127,127,84,No,No
+380,Female,39,29,Overweight,No,Yes,Yes,245,103,61,Drug A,166,118,130,118,23,Yes,Yes
+381,Male,56,23.8,Healthy Weight,Yes,No,No,231,91,72,Drug B,130,140,123,127,83,Yes,Yes
+382,Female,41,26.9,Overweight,No,Yes,No,242,125,101,Drug A,147,142,140,151,61,Yes,Yes
+383,Female,21,27.1,Overweight,Yes,No,Yes,226,116,72,Drug B,157,130,138,136,84,No,Yes
+384,Female,55,28.6,Overweight,No,No,Yes,231,105,88,Placebo,136,140,144,121,84,No,Yes
+385,Male,44,25.5,Overweight,No,Yes,Yes,219,116,83,Drug A,160,158,128,145,84,No,Yes
+386,Male,61,24.3,Healthy Weight,No,No,No,163,108,64,Placebo,154,116,133,135,84,No,Yes
+387,Male,39,15.4,Under Weight,No,No,Yes,192,137,84,Placebo,153,125,134,123,84,No,Yes
+388,Female,50,25.6,Overweight,Yes,No,No,233,112,76,Drug A,156,127,119,132,84,No,Yes
+389,Male,47,27.7,Overweight,No,No,No,237,148,72,Drug B,149,142,136,126,84,No,Yes
+390,Male,55,28.1,Overweight,Yes,No,Yes,225,140,86,Placebo,161,144,140,135,25,Yes,Yes
+391,Female,42,23.8,Healthy Weight,Yes,No,No,167,107,98,Placebo,158,136,143,122,84,No,Yes
+392,Male,65,33.1,Obesity,No,Yes,Yes,217,83,72,Drug A,148,121,149,135,84,No,Yes
+393,Male,50,27.1,Overweight,Yes,Yes,Yes,197,106,59,Placebo,162,132,119,146,71,Yes,Yes
+394,Male,80,26.5,Overweight,Yes,Yes,No,179,123,65,Drug A,154,133,142,143,84,No,Yes
+395,Male,89,31.1,Obesity,Yes,Yes,Yes,212,126,87,Drug B,158,138,143,133,84,No,Yes
+396,Female,61,23.1,Healthy Weight,Yes,Yes,Yes,233,133,71,Drug B,143,159,133,133,84,No,Yes
+397,Male,36,24.2,Healthy Weight,No,No,No,183,116,101,Drug B,169,132,142,134,84,No,No
+398,Male,49,35.6,Obesity,Yes,Yes,No,197,134,80,Drug A,150,141,119,139,84,No,Yes
+399,Female,43,26,Overweight,Yes,No,No,158,115,69,Drug B,160,132,137,134,84,No,Yes
+400,Male,72,32.5,Obesity,No,No,Yes,198,126,83,Placebo,149,125,101,136,76,Yes,Yes
+401,Male,71,20.2,Healthy Weight,No,Yes,Yes,196,122,59,Placebo,147,148,138,136,84,No,Yes
+402,Male,42,25.2,Overweight,Yes,No,No,176,137,77,Drug B,159,127,153,132,84,No,Yes
+403,Female,49,27.5,Overweight,No,No,Yes,199,119,79,Placebo,131,173,152,137,49,Yes,Yes
+404,Male,34,27.2,Overweight,No,No,No,157,108,84,Drug A,156,141,106,131,84,No,Yes
+405,Male,63,22,Healthy Weight,No,No,Yes,200,164,85,Drug B,155,141,141,140,29,Yes,Yes
+406,Male,69,21.7,Healthy Weight,No,No,No,218,123,75,Drug A,154,162,135,132,42,Yes,Yes
+407,Male,55,30.3,Obesity,Yes,No,No,208,128,71,Drug A,158,137,139,119,84,No,Yes
+408,Male,42,17.1,Under Weight,No,Yes,No,172,132,83,Drug B,145,126,129,142,84,No,No
+409,Female,64,30.9,Obesity,Yes,No,Yes,197,136,75,Drug A,142,128,139,118,84,No,Yes
+410,Female,70,21,Healthy Weight,No,Yes,Yes,303,91,79,Drug B,150,131,133,143,22,Yes,Yes
+411,Male,37,27.8,Overweight,Yes,No,No,236,136,68,Drug A,166,155,124,119,84,No,Yes
+412,Male,56,28.6,Overweight,Yes,No,Yes,216,153,68,Drug B,142,138,139,120,84,No,Yes
+413,Male,34,25.2,Overweight,No,No,Yes,242,116,87,Drug A,157,131,142,139,84,No,Yes
+414,Male,58,23.4,Healthy Weight,Yes,No,Yes,165,103,93,Drug A,154,150,136,129,84,No,Yes
+415,Male,29,26.7,Overweight,No,No,No,187,101,95,Drug B,136,156,141,112,84,No,Yes
+416,Female,83,27.8,Overweight,Yes,Yes,Yes,161,102,81,Placebo,129,132,130,145,79,Yes,Yes
+417,Female,84,29.5,Overweight,No,Yes,No,204,130,92,Drug A,126,135,149,105,84,No,No
+418,Female,63,17.8,Under Weight,Yes,No,No,179,125,92,Placebo,157,144,131,123,84,No,Yes
+419,Female,49,19.5,Healthy Weight,Yes,No,Yes,228,81,68,Drug A,150,140,129,115,84,No,Yes
+420,Female,60,31.7,Obesity,No,Yes,No,156,141,70,Placebo,172,145,146,124,84,No,No
+421,Male,38,30.2,Obesity,Yes,Yes,No,202,130,90,Drug A,157,161,147,131,70,Yes,Yes
+422,Male,26,27.7,Overweight,Yes,Yes,No,181,107,81,Placebo,160,139,142,127,64,Yes,No
+423,Female,55,28.9,Overweight,Yes,No,No,247,141,75,Drug A,166,137,137,124,84,No,Yes
+424,Male,37,15.4,Under Weight,No,No,Yes,205,96,62,Drug B,156,139,124,133,27,Yes,Yes
+425,Male,46,30.4,Obesity,No,Yes,Yes,110,112,75,Drug B,160,148,148,121,84,No,Yes
+426,Male,68,24.1,Healthy Weight,No,No,Yes,251,118,76,Drug B,166,137,154,109,84,No,Yes
+427,Male,64,26.9,Overweight,No,Yes,No,182,107,73,Placebo,159,145,136,121,84,No,No
+428,Female,39,29.5,Overweight,Yes,Yes,No,224,105,82,Drug A,140,140,142,136,84,No,Yes
+429,Male,69,24.6,Healthy Weight,Yes,No,Yes,186,100,74,Drug B,159,134,148,149,84,No,Yes
+430,Female,47,28.1,Overweight,Yes,Yes,Yes,198,120,92,Placebo,156,126,126,119,84,No,Yes
+431,Female,74,24.4,Healthy Weight,No,Yes,No,244,121,71,Placebo,158,135,145,121,15,Yes,No
+432,Male,29,21.6,Healthy Weight,Yes,No,Yes,217,112,75,Placebo,155,144,116,121,50,Yes,Yes
+433,Male,45,30.8,Obesity,No,Yes,No,350,138,80,Drug B,148,141,158,138,53,Yes,No
+434,Male,50,29,Overweight,No,No,No,183,115,76,Drug B,149,148,129,130,84,No,Yes
+435,Female,59,32.9,Obesity,No,Yes,Yes,183,130,63,Drug B,158,151,132,135,49,Yes,Yes
+436,Female,43,26.3,Overweight,Yes,No,Yes,185,125,74,Placebo,152,150,138,138,31,Yes,Yes
+437,Female,57,30.5,Obesity,Yes,Yes,No,201,200,80,Drug B,140,136,121,132,84,No,No
+438,Female,19,33.9,Obesity,Yes,Yes,No,200,129,85,Drug A,147,124,132,134,84,No,Yes
+439,Female,43,24.9,Overweight,No,No,Yes,168,117,74,Drug A,134,137,136,118,84,No,Yes
+440,Male,44,20.7,Healthy Weight,Yes,No,No,201,106,65,Placebo,138,154,131,129,84,No,Yes
+441,Female,53,25,Overweight,No,No,No,163,120,77,Drug A,148,139,157,124,84,No,Yes
+442,Male,40,25.1,Overweight,Yes,Yes,Yes,228,107,72,Drug B,128,120,115,117,84,No,Yes
+443,Female,32,26.6,Overweight,Yes,No,No,203,136,90,Drug B,130,146,134,118,17,Yes,Yes
+444,Female,53,32.8,Obesity,Yes,Yes,No,168,128,67,Placebo,163,143,148,139,84,No,No
+445,Male,53,24.7,Healthy Weight,No,Yes,No,263,150,75,Drug B,143,135,126,117,20,Yes,No
+446,Female,31,27.5,Overweight,Yes,Yes,No,236,117,92,Placebo,128,142,133,126,81,Yes,No
+447,Male,32,25.1,Overweight,Yes,Yes,Yes,242,116,93,Drug A,149,156,156,140,84,No,Yes
+448,Female,46,26.1,Overweight,Yes,Yes,Yes,219,123,93,Placebo,166,156,114,133,84,No,Yes
+449,Male,49,27.3,Overweight,Yes,Yes,No,223,116,80,Drug B,158,135,126,137,84,No,Yes
+450,Male,65,31.3,Obesity,Yes,Yes,No,211,104,87,Placebo,155,140,122,133,84,No,Yes
+451,Male,56,26.5,Overweight,Yes,No,No,203,99,84,Drug B,164,123,142,129,84,No,Yes
+452,Male,75,28.9,Overweight,Yes,No,Yes,261,107,83,Drug A,141,131,125,108,84,No,Yes
+453,Female,53,29.1,Overweight,Yes,Yes,Yes,195,101,85,Placebo,159,164,140,124,84,No,Yes
+454,Female,70,29.7,Overweight,Yes,No,Yes,205,127,90,Drug B,143,158,128,116,84,No,Yes
+455,Male,28,23.7,Healthy Weight,No,No,Yes,187,118,72,Drug A,150,137,133,126,84,No,Yes
+456,Male,36,32.5,Obesity,Yes,No,No,191,115,85,Drug A,177,132,144,151,83,Yes,Yes
+457,Female,36,24.5,Healthy Weight,No,Yes,No,199,121,64,Drug A,162,124,137,131,84,No,Yes
+458,Female,23,25.6,Overweight,Yes,Yes,No,228,126,74,Placebo,159,166,114,123,84,No,Yes
+459,Male,20,31.2,Obesity,Yes,No,No,245,139,60,Drug B,141,133,143,135,84,No,Yes
+460,Female,63,21.6,Healthy Weight,No,Yes,No,195,117,83,Drug A,177,153,155,129,84,No,No
+461,Male,51,22.5,Healthy Weight,Yes,No,No,154,132,76,Drug A,137,127,123,128,84,No,Yes
+462,Female,57,20.6,Healthy Weight,Yes,Yes,Yes,203,134,61,Placebo,153,149,132,129,76,Yes,Yes
+463,Male,52,26.7,Overweight,No,Yes,Yes,198,122,83,Placebo,161,157,134,129,84,No,Yes
+464,Female,72,26.7,Overweight,No,Yes,Yes,191,123,67,Placebo,162,137,127,136,84,No,Yes
+465,Female,55,27.5,Overweight,Yes,Yes,No,234,118,87,Drug A,163,157,120,131,84,No,No
+466,Male,57,28.2,Overweight,No,No,Yes,173,119,75,Drug B,148,148,155,124,84,No,Yes
+467,Female,23,23.6,Healthy Weight,Yes,No,Yes,211,146,69,Placebo,140,132,151,138,84,No,Yes
+468,Female,63,22,Healthy Weight,Yes,No,Yes,176,95,81,Drug A,146,147,120,123,84,No,Yes
+469,Female,46,30.1,Obesity,Yes,Yes,Yes,256,140,86,Drug B,139,132,114,143,84,No,Yes
+470,Female,20,29,Overweight,Yes,Yes,No,350,107,92,Drug B,158,134,132,120,6,Yes,No
+471,Male,53,20,Healthy Weight,No,Yes,Yes,189,112,82,Drug A,163,149,140,137,84,No,Yes
+472,Male,54,25.6,Overweight,Yes,Yes,No,187,100,73,Drug B,176,134,134,143,84,No,Yes
+473,Male,60,22.4,Healthy Weight,Yes,Yes,Yes,207,138,67,Placebo,154,140,147,142,84,No,Yes
+474,Male,59,17.7,Under Weight,Yes,Yes,No,222,133,107,Drug B,140,152,132,129,84,No,Yes
+475,Female,58,26.6,Overweight,Yes,No,No,217,119,79,Drug A,162,126,122,137,84,No,Yes
+476,Male,80,25.7,Overweight,No,Yes,No,201,101,69,Drug B,161,159,152,109,79,Yes,No
+477,Female,74,25.6,Overweight,Yes,No,Yes,221,131,88,Drug B,147,165,132,134,84,No,Yes
+478,Female,53,26.9,Overweight,Yes,Yes,No,230,122,86,Placebo,131,147,132,129,51,Yes,Yes
+479,Female,48,29.5,Overweight,No,Yes,No,255,118,75,Drug B,159,145,132,136,20,Yes,Yes
+480,Female,39,26.8,Overweight,No,Yes,No,154,104,87,Placebo,164,134,136,131,68,Yes,Yes
+481,Male,64,23.5,Healthy Weight,Yes,Yes,Yes,199,114,68,Drug B,146,146,109,143,41,Yes,Yes
+482,Male,37,23.1,Healthy Weight,Yes,No,Yes,225,200,84,Drug B,156,134,143,128,84,No,Yes
+483,Female,49,25.5,Overweight,No,No,No,158,107,76,Placebo,147,143,143,137,64,Yes,No
+484,Male,65,27.2,Overweight,Yes,No,No,177,121,87,Placebo,158,132,142,129,84,No,Yes
+485,Female,48,21.8,Healthy Weight,No,Yes,No,207,120,81,Drug B,149,149,130,137,84,No,No
+486,Female,57,25.3,Overweight,Yes,Yes,No,210,104,85,Drug A,146,148,136,118,84,No,Yes
+487,Male,76,29.9,Obesity,Yes,No,No,172,133,80,Drug B,151,155,119,136,84,No,Yes
+488,Female,81,25.6,Overweight,Yes,No,No,202,127,78,Drug A,147,164,139,126,84,No,Yes
+489,Female,71,23.2,Healthy Weight,Yes,No,No,170,110,65,Drug A,143,132,126,134,84,No,Yes
+490,Female,77,24.9,Overweight,Yes,No,No,148,124,86,Drug B,146,152,149,121,84,No,Yes
+491,Female,37,30.5,Obesity,Yes,Yes,No,188,101,93,Drug B,150,123,125,135,84,No,Yes
+492,Male,85,30.9,Obesity,Yes,Yes,No,196,137,93,Drug A,168,151,137,145,44,Yes,Yes
+493,Male,64,27.6,Overweight,Yes,No,Yes,197,105,104,Placebo,148,144,125,124,84,No,Yes
+494,Female,69,23.8,Healthy Weight,Yes,No,Yes,174,129,81,Drug A,158,129,144,133,84,No,Yes
+495,Female,61,28.4,Overweight,Yes,Yes,No,226,115,85,Placebo,171,136,156,128,84,No,Yes
+496,Male,75,24,Healthy Weight,No,No,No,217,110,100,Placebo,155,140,132,110,84,No,No
+497,Female,40,20.3,Healthy Weight,No,Yes,Yes,219,124,82,Drug A,150,133,146,128,18,Yes,Yes
+498,Female,44,26.5,Overweight,No,No,Yes,208,126,65,Drug B,146,117,120,127,84,No,Yes
+499,Female,43,33.8,Obesity,Yes,No,Yes,156,109,82,Drug A,155,143,154,129,84,No,Yes
+500,Male,42,29.2,Overweight,No,Yes,Yes,145,92,77,Drug B,162,146,135,125,84,No,Yes
+501,Female,47,30.7,Obesity,Yes,Yes,No,188,127,78,Placebo,148,142,126,137,73,Yes,No
+502,Female,75,27.4,Overweight,Yes,Yes,Yes,216,132,89,Placebo,152,134,139,149,84,No,Yes
+503,Female,37,23.6,Healthy Weight,No,Yes,No,198,124,76,Placebo,153,151,126,142,84,No,No
+504,Female,57,25.2,Overweight,No,Yes,No,162,103,86,Drug B,159,153,136,137,84,No,No
+505,Male,78,24.9,Overweight,Yes,No,No,178,126,90,Placebo,163,112,136,131,84,No,Yes
+506,Male,23,24.1,Healthy Weight,Yes,Yes,Yes,227,124,86,Placebo,153,153,148,131,84,No,Yes
+507,Male,64,28.8,Overweight,Yes,Yes,No,206,118,73,Drug B,149,119,129,142,84,No,Yes
+508,Female,35,21.2,Healthy Weight,No,Yes,No,244,132,86,Drug A,167,136,131,143,84,No,Yes
+509,Male,71,29.5,Overweight,No,Yes,Yes,200,133,90,Placebo,152,127,136,124,15,Yes,Yes
+510,Male,62,29.5,Overweight,Yes,Yes,No,208,104,77,Drug A,169,132,145,139,84,No,Yes
+511,Male,56,21.2,Healthy Weight,Yes,Yes,Yes,237,89,78,Drug A,149,156,156,118,54,Yes,Yes
+512,Female,48,28.6,Overweight,Yes,Yes,Yes,204,97,82,Drug B,157,146,152,118,37,Yes,Yes
+513,Male,23,35.7,Obesity,Yes,No,Yes,196,113,80,Drug B,131,146,146,146,84,No,Yes
+514,Male,37,23.8,Healthy Weight,Yes,Yes,Yes,189,148,68,Drug B,149,115,114,130,84,No,Yes
+515,Female,37,29.4,Overweight,Yes,Yes,Yes,199,110,82,Drug A,150,142,145,130,84,No,Yes
+516,Male,69,22.9,Healthy Weight,No,No,No,216,101,77,Placebo,141,148,143,140,84,No,Yes
+517,Female,47,30.4,Obesity,No,Yes,Yes,185,129,84,Placebo,138,150,127,128,19,Yes,Yes
+518,Male,47,27,Overweight,Yes,Yes,Yes,232,133,75,Placebo,161,128,129,122,84,No,Yes
+519,Female,39,32.6,Obesity,No,Yes,No,157,129,79,Placebo,161,151,120,131,84,No,No
+520,Male,50,20.2,Healthy Weight,No,Yes,No,204,92,82,Placebo,134,123,135,113,84,No,No
+521,Male,22,25.8,Overweight,No,Yes,Yes,229,105,81,Placebo,155,161,136,125,84,No,Yes
+522,Male,64,23.9,Healthy Weight,Yes,Yes,No,185,124,68,Placebo,137,130,116,128,84,No,Yes
+523,Female,61,25.2,Overweight,Yes,Yes,Yes,274,93,85,Placebo,137,149,118,116,84,No,Yes
+524,Male,71,23.5,Healthy Weight,Yes,Yes,Yes,205,117,77,Placebo,156,144,137,132,63,Yes,Yes
+525,Female,47,22.7,Healthy Weight,No,Yes,No,229,109,78,Drug B,142,127,124,123,84,No,No
+526,Male,63,28.3,Overweight,No,Yes,Yes,235,135,91,Drug A,162,154,132,141,84,No,Yes
+527,Female,32,21.6,Healthy Weight,Yes,Yes,Yes,163,113,85,Placebo,150,140,146,127,84,No,Yes
+528,Male,61,31.9,Obesity,No,Yes,No,155,103,96,Placebo,156,150,130,119,84,No,No
+529,Female,55,21.3,Healthy Weight,No,Yes,Yes,134,108,83,Drug B,144,143,136,132,20,Yes,Yes
+530,Female,67,26.4,Overweight,No,Yes,No,149,117,89,Placebo,136,150,142,129,84,No,No
+531,Female,65,28.1,Overweight,No,No,Yes,191,125,63,Drug A,161,140,123,130,84,No,Yes
+532,Female,33,28.3,Overweight,Yes,Yes,Yes,164,146,84,Placebo,153,153,149,132,84,No,Yes
+533,Male,57,24.8,Healthy Weight,No,No,No,240,117,75,Drug B,147,136,145,126,46,Yes,Yes
+534,Male,79,26.3,Overweight,Yes,No,Yes,184,97,80,Placebo,151,146,149,127,40,Yes,Yes
+535,Female,42,29.8,Overweight,Yes,Yes,Yes,235,168,76,Drug B,166,145,130,136,84,No,Yes
+536,Female,61,20.2,Healthy Weight,Yes,No,Yes,189,125,93,Drug B,142,150,119,146,21,Yes,Yes
+537,Male,52,22.9,Healthy Weight,Yes,No,Yes,220,119,65,Placebo,141,133,141,111,84,No,Yes
+538,Female,49,27.3,Overweight,No,Yes,No,193,156,104,Drug A,143,142,142,129,84,No,No
+539,Female,61,24.2,Healthy Weight,Yes,No,No,233,126,70,Placebo,131,133,163,140,84,No,Yes
+540,Female,65,31.5,Obesity,No,No,Yes,231,123,67,Drug B,160,151,154,118,84,No,Yes
+541,Female,43,28.7,Overweight,No,No,Yes,189,117,79,Drug B,152,132,130,142,84,No,Yes
+542,Male,54,26.3,Overweight,Yes,No,No,228,114,85,Drug B,152,161,124,126,84,No,Yes
+543,Female,61,20,Healthy Weight,Yes,Yes,No,200,137,87,Drug B,149,149,142,137,84,No,Yes
+544,Female,31,26.1,Overweight,No,No,No,203,130,85,Drug A,144,140,157,145,84,No,Yes
+545,Female,72,24.7,Healthy Weight,No,Yes,No,197,129,80,Drug B,140,154,122,139,84,No,No
+546,Male,36,25.6,Overweight,Yes,Yes,No,177,115,84,Drug B,160,139,126,142,84,No,Yes
+547,Female,79,21.3,Healthy Weight,No,No,No,192,104,90,Drug A,133,147,154,108,84,No,Yes
+548,Male,51,28,Overweight,Yes,No,No,250,102,84,Drug B,155,146,155,117,84,No,Yes
+549,Female,41,21.8,Healthy Weight,Yes,No,Yes,224,130,92,Drug B,140,145,137,136,84,No,Yes
+550,Male,72,25.1,Overweight,No,No,Yes,226,120,107,Drug B,153,133,117,121,84,No,Yes
+551,Female,52,27.5,Overweight,No,Yes,Yes,161,91,85,Placebo,141,125,129,124,26,Yes,Yes
+552,Female,76,22.9,Healthy Weight,Yes,Yes,Yes,154,143,87,Drug B,144,120,148,144,84,No,Yes
+553,Female,44,28.3,Overweight,Yes,Yes,Yes,266,130,94,Placebo,171,135,159,131,84,No,Yes
+554,Male,42,20.7,Healthy Weight,Yes,Yes,No,180,114,84,Placebo,158,148,135,130,39,Yes,Yes
+555,Female,29,27.9,Overweight,Yes,Yes,No,220,124,91,Placebo,152,126,138,114,6,Yes,Yes
+556,Male,57,29.4,Overweight,Yes,Yes,Yes,215,97,84,Placebo,145,166,137,111,84,No,Yes
+557,Female,47,24.9,Overweight,No,Yes,Yes,200,127,78,Drug A,136,148,125,128,44,Yes,No
+558,Female,58,21.4,Healthy Weight,Yes,No,No,162,135,75,Drug B,152,155,150,117,84,No,Yes
+559,Male,52,25.5,Overweight,Yes,No,Yes,223,98,80,Placebo,146,133,135,112,84,No,Yes
+560,Female,53,18.2,Under Weight,No,No,No,155,131,74,Placebo,174,135,142,143,84,No,Yes
+561,Female,48,30.7,Obesity,No,Yes,Yes,213,134,92,Drug A,123,123,138,135,84,No,Yes
+562,Male,47,33.4,Obesity,Yes,No,Yes,230,120,78,Placebo,160,149,140,135,84,No,Yes
+563,Male,39,30.3,Obesity,Yes,Yes,Yes,208,127,118,Drug B,147,159,133,139,33,Yes,Yes
+564,Female,62,25.9,Overweight,No,No,Yes,174,107,89,Placebo,158,129,148,136,38,Yes,Yes
+565,Male,61,25.9,Overweight,Yes,Yes,No,178,116,90,Drug A,145,126,138,119,84,No,Yes
+566,Female,66,19.9,Healthy Weight,Yes,No,No,245,118,83,Placebo,143,151,129,143,84,No,Yes
+567,Male,34,29.2,Overweight,No,No,No,233,136,70,Placebo,129,122,142,117,84,No,Yes
+568,Male,35,25.2,Overweight,Yes,Yes,No,189,124,86,Drug A,147,163,146,125,84,No,Yes
+569,Female,62,23.4,Healthy Weight,Yes,No,Yes,208,129,60,Drug A,180,147,134,133,13,Yes,Yes
+570,Female,65,20.4,Healthy Weight,Yes,No,No,161,109,83,Drug A,162,119,106,133,84,No,Yes
+571,Male,43,24.8,Healthy Weight,No,Yes,Yes,201,110,66,Drug B,170,144,153,136,84,No,Yes
+572,Male,37,22.6,Healthy Weight,No,Yes,Yes,175,107,80,Drug A,161,141,127,139,84,No,Yes
+573,Male,55,24.4,Healthy Weight,No,No,Yes,262,133,87,Drug B,164,110,131,122,70,Yes,Yes
+574,Male,32,21.1,Healthy Weight,Yes,Yes,Yes,218,121,93,Drug B,161,139,153,117,65,Yes,Yes
+575,Female,58,32.8,Obesity,Yes,No,No,172,123,85,Drug A,156,133,114,118,84,No,Yes
+576,Male,75,25.9,Overweight,Yes,No,No,211,117,81,Drug B,143,129,123,136,52,Yes,Yes
+577,Female,19,30.3,Obesity,No,Yes,No,256,107,93,Drug B,144,143,127,125,84,No,No
+578,Male,41,15.6,Under Weight,Yes,Yes,No,201,128,87,Drug B,131,150,121,134,84,No,Yes
+579,Female,61,24.2,Healthy Weight,No,No,No,245,128,77,Placebo,150,161,147,142,84,No,Yes
+580,Male,72,23.3,Healthy Weight,No,No,No,176,127,79,Drug B,161,108,149,123,84,No,Yes
+581,Female,47,21.1,Healthy Weight,No,Yes,No,167,124,78,Drug A,162,149,141,139,84,No,No
+582,Female,51,32.2,Obesity,No,Yes,No,192,129,67,Drug A,151,129,130,124,84,No,No
+583,Male,55,20.3,Healthy Weight,No,Yes,Yes,237,125,90,Drug A,143,154,130,136,84,No,Yes
+584,Male,69,27.3,Overweight,No,Yes,Yes,271,117,75,Drug B,189,144,129,130,84,No,Yes
+585,Male,63,29.4,Overweight,Yes,Yes,Yes,194,106,82,Drug B,159,157,129,121,84,No,Yes
+586,Male,45,26.7,Overweight,Yes,No,Yes,206,97,88,Drug B,167,122,140,139,84,No,Yes
+587,Female,44,22.5,Healthy Weight,Yes,Yes,Yes,207,99,74,Drug B,146,146,145,137,6,Yes,Yes
+588,Female,54,29.8,Overweight,No,Yes,No,185,133,69,Drug B,150,144,130,121,84,No,No
+589,Male,38,26.7,Overweight,Yes,Yes,No,198,118,64,Drug A,155,153,139,130,77,Yes,Yes
+590,Female,21,21.7,Healthy Weight,Yes,No,No,253,114,69,Drug B,170,137,109,155,84,No,Yes
+591,Female,42,20.4,Healthy Weight,Yes,Yes,No,170,130,86,Placebo,146,154,136,122,43,Yes,Yes
+592,Male,54,34.3,Obesity,No,No,Yes,163,113,85,Placebo,160,135,125,128,32,Yes,Yes
+593,Female,52,23.3,Healthy Weight,No,Yes,No,199,141,86,Placebo,125,135,147,144,41,Yes,Yes
+594,Male,48,18.6,Healthy Weight,Yes,Yes,No,191,133,75,Drug A,144,140,148,119,84,No,Yes
+595,Female,52,27.2,Overweight,Yes,Yes,No,155,127,81,Drug A,163,135,145,123,84,No,Yes
+596,Female,54,20.6,Healthy Weight,Yes,No,Yes,175,103,73,Drug A,148,153,129,125,84,No,Yes
+597,Male,80,18.2,Under Weight,Yes,Yes,Yes,195,130,81,Drug A,145,160,133,130,27,Yes,Yes
+598,Male,35,30.6,Obesity,No,No,Yes,239,109,75,Drug B,163,135,143,162,73,Yes,Yes
+599,Male,55,28.5,Overweight,No,No,No,201,119,83,Drug B,139,144,126,135,84,No,Yes
+600,Female,31,24,Healthy Weight,Yes,Yes,Yes,133,117,86,Placebo,155,141,139,136,29,Yes,Yes
+601,Female,77,22.7,Healthy Weight,No,No,Yes,230,116,79,Drug B,135,125,130,116,84,No,Yes
+602,Female,69,27.1,Overweight,No,No,No,255,146,81,Drug A,144,143,149,131,84,No,No
+603,Female,56,26.6,Overweight,Yes,No,Yes,203,99,84,Drug B,169,130,118,106,84,No,Yes
+604,Female,40,28.5,Overweight,Yes,Yes,Yes,201,130,56,Drug B,167,127,144,127,84,No,Yes
+605,Female,53,24.4,Healthy Weight,Yes,No,No,185,118,85,Drug A,163,149,150,145,84,No,Yes
+606,Male,51,29.6,Overweight,Yes,No,Yes,177,116,79,Drug B,143,132,106,128,84,No,Yes
+607,Male,61,22.7,Healthy Weight,Yes,No,No,226,127,91,Placebo,127,138,142,129,84,No,Yes
+608,Female,42,24.7,Healthy Weight,No,Yes,Yes,208,108,73,Placebo,136,128,131,130,84,No,Yes
+609,Male,48,29,Overweight,No,Yes,No,214,140,71,Drug A,161,141,136,129,84,No,No
+610,Female,56,30,Obesity,No,No,Yes,191,124,70,Placebo,147,146,132,131,84,No,No
+611,Female,59,18.2,Under Weight,No,Yes,Yes,208,113,84,Drug A,124,146,143,115,84,No,No
+612,Male,46,26.4,Overweight,No,Yes,No,185,157,76,Drug B,148,127,145,125,66,Yes,No
+613,Male,43,28.4,Overweight,No,No,Yes,186,109,74,Drug A,167,155,142,127,84,No,Yes
+614,Female,64,20.2,Healthy Weight,Yes,Yes,Yes,170,114,77,Drug A,158,158,134,136,84,No,Yes
+615,Male,49,27.9,Overweight,Yes,Yes,No,186,116,73,Drug A,140,144,130,132,84,No,Yes
+616,Male,34,22.7,Healthy Weight,Yes,Yes,Yes,216,86,71,Drug B,131,142,133,122,82,Yes,Yes
+617,Female,29,30.1,Obesity,No,Yes,Yes,217,135,65,Drug A,140,141,132,138,14,Yes,Yes
+618,Female,64,28.2,Overweight,No,No,Yes,196,106,77,Drug A,150,143,137,142,84,No,Yes
+619,Male,55,29.1,Overweight,No,No,No,240,119,92,Drug B,161,145,126,117,49,Yes,Yes
+620,Male,55,26.5,Overweight,No,Yes,No,251,126,83,Placebo,127,142,141,132,84,No,No
+621,Male,68,29.5,Overweight,No,No,No,181,120,85,Placebo,162,148,124,123,83,Yes,No
+622,Male,70,31.5,Obesity,No,No,Yes,119,132,59,Drug A,150,136,119,124,84,No,Yes
+623,Female,61,33.9,Obesity,Yes,No,Yes,201,131,56,Drug B,157,154,138,134,84,No,Yes
+624,Female,23,25.9,Overweight,Yes,No,No,212,129,74,Drug B,130,140,140,138,73,Yes,Yes
+625,Male,44,17,Under Weight,Yes,No,No,129,109,62,Placebo,142,119,146,134,84,No,Yes
+626,Female,23,26.1,Overweight,No,No,Yes,210,128,87,Placebo,145,139,143,125,26,Yes,Yes
+627,Female,67,26.8,Overweight,Yes,No,No,194,93,90,Drug A,163,145,137,141,84,No,Yes
+628,Male,40,25.4,Overweight,Yes,No,No,242,106,89,Drug B,162,155,143,140,84,No,Yes
+629,Male,47,30,Obesity,Yes,No,Yes,175,119,51,Drug B,169,117,122,133,84,No,Yes
+630,Female,43,23.9,Healthy Weight,Yes,Yes,No,208,111,92,Drug A,144,140,122,118,84,No,Yes
+631,Female,63,24.8,Healthy Weight,Yes,No,No,226,140,83,Drug A,162,126,135,145,84,No,Yes
+632,Male,44,27.6,Overweight,No,No,Yes,216,110,74,Drug B,150,128,142,133,84,No,Yes
+633,Female,80,23.8,Healthy Weight,Yes,Yes,No,227,129,84,Placebo,142,128,145,141,84,No,No
+634,Female,57,26.4,Overweight,Yes,No,No,178,118,94,Drug A,161,130,151,134,84,No,Yes
+635,Male,33,18.2,Under Weight,No,Yes,No,211,134,92,Drug B,167,154,139,129,84,No,No
+636,Male,23,21.5,Healthy Weight,Yes,No,No,188,108,88,Drug B,161,130,134,138,84,No,Yes
+637,Female,44,20.7,Healthy Weight,Yes,No,No,207,123,82,Drug B,144,135,128,119,84,No,Yes
+638,Male,39,22.6,Healthy Weight,Yes,Yes,No,191,110,76,Placebo,144,142,138,116,84,No,Yes
+639,Female,44,23.2,Healthy Weight,No,No,Yes,227,121,92,Drug A,167,151,134,124,84,No,Yes
+640,Male,56,27.5,Overweight,No,No,Yes,214,100,50,Drug A,154,132,131,133,84,No,Yes
+641,Male,41,29.9,Obesity,No,No,Yes,196,125,69,Placebo,160,130,128,126,44,Yes,Yes
+642,Female,28,23.1,Healthy Weight,Yes,No,Yes,250,127,76,Placebo,146,134,124,125,84,No,Yes
+643,Female,74,22,Healthy Weight,Yes,Yes,No,200,96,82,Placebo,165,126,124,139,84,No,Yes
+644,Female,76,21.8,Healthy Weight,Yes,No,No,146,92,89,Placebo,140,151,151,125,23,Yes,No
+645,Male,86,24.3,Healthy Weight,Yes,Yes,No,188,120,79,Placebo,158,114,138,140,84,No,No
+646,Female,62,25,Overweight,No,Yes,No,210,120,71,Drug A,140,134,130,122,84,No,Yes
+647,Male,50,24.7,Healthy Weight,No,Yes,Yes,188,97,83,Drug A,134,117,137,122,84,No,Yes
+648,Male,33,17.7,Under Weight,No,No,Yes,213,133,88,Drug B,152,140,130,126,84,No,Yes
+649,Female,64,25.6,Overweight,No,Yes,Yes,209,113,83,Drug B,161,158,134,118,84,No,No
+650,Male,24,30.7,Obesity,Yes,No,No,206,111,92,Placebo,129,160,133,134,84,No,Yes
+651,Female,73,22.8,Healthy Weight,No,No,No,219,142,68,Placebo,171,132,134,133,84,No,Yes
+652,Male,52,35.8,Obesity,No,Yes,Yes,165,127,63,Placebo,156,149,161,114,84,No,No
+653,Female,78,25.4,Overweight,Yes,No,Yes,190,120,93,Placebo,144,109,147,122,84,No,Yes
+654,Male,35,25.6,Overweight,Yes,Yes,Yes,213,108,58,Drug B,146,143,136,135,7,Yes,Yes
+655,Male,64,27.7,Overweight,Yes,No,No,182,116,86,Placebo,151,135,127,136,84,No,Yes
+656,Male,46,19.5,Healthy Weight,No,Yes,Yes,232,124,88,Placebo,150,131,148,133,84,No,No
+657,Female,26,23.1,Healthy Weight,No,Yes,Yes,206,148,69,Drug A,148,116,125,147,14,Yes,Yes
+658,Male,45,19.8,Healthy Weight,No,No,Yes,219,99,83,Drug A,144,138,134,147,84,No,Yes
+659,Female,47,23.2,Healthy Weight,No,Yes,No,173,116,98,Placebo,113,120,144,115,77,Yes,No
+660,Female,33,26.5,Overweight,No,No,Yes,192,116,59,Drug A,172,140,130,126,64,Yes,Yes
+661,Male,54,20.5,Healthy Weight,No,Yes,Yes,172,114,72,Placebo,171,129,131,116,58,Yes,Yes
+662,Male,51,28.4,Overweight,Yes,Yes,Yes,178,113,93,Placebo,137,141,140,120,63,Yes,Yes
+663,Male,73,27.2,Overweight,Yes,Yes,Yes,174,106,77,Drug A,148,146,137,132,84,No,Yes
+664,Male,67,22.4,Healthy Weight,Yes,No,Yes,181,75,75,Drug A,167,134,132,134,84,No,Yes
+665,Male,58,26.9,Overweight,No,Yes,Yes,261,114,93,Placebo,162,128,133,122,84,No,No
+666,Male,61,29,Overweight,No,Yes,Yes,209,122,86,Placebo,165,133,138,133,84,No,Yes
+667,Female,32,30.2,Obesity,Yes,No,Yes,190,111,81,Drug A,137,132,140,123,84,No,Yes
+668,Male,82,25.1,Overweight,Yes,No,Yes,239,120,80,Drug B,181,122,149,132,63,Yes,Yes
+669,Female,30,25.6,Overweight,Yes,No,No,259,116,91,Drug A,136,131,130,131,84,No,Yes
+670,Male,48,25.7,Overweight,No,No,Yes,203,129,70,Placebo,159,138,149,127,84,No,Yes
+671,Male,26,31.8,Obesity,Yes,No,No,132,135,82,Placebo,152,137,119,120,84,No,Yes
+672,Female,43,30.5,Obesity,Yes,No,Yes,165,116,81,Placebo,145,144,128,125,84,No,Yes
+673,Male,83,29.3,Overweight,Yes,Yes,No,225,124,77,Drug A,145,156,120,135,84,No,Yes
+674,Female,58,24.9,Overweight,Yes,Yes,No,228,200,71,Placebo,138,144,138,125,84,No,Yes
+675,Female,45,27.5,Overweight,No,Yes,No,179,106,77,Drug A,169,158,140,127,84,No,No
+676,Male,61,27.6,Overweight,No,Yes,Yes,151,135,77,Drug A,151,132,120,119,84,No,No
+677,Female,40,21.8,Healthy Weight,No,No,No,242,124,72,Drug A,153,156,136,126,84,No,No
+678,Female,59,19.1,Healthy Weight,Yes,Yes,No,236,102,93,Placebo,153,147,125,130,1,Yes,Yes
+679,Male,48,28.6,Overweight,Yes,No,No,226,96,88,Placebo,145,126,140,123,84,No,No
+680,Female,31,19.9,Healthy Weight,No,Yes,Yes,262,144,81,Placebo,136,145,118,126,8,Yes,Yes
+681,Male,72,26,Overweight,Yes,No,No,226,131,87,Placebo,153,125,145,119,84,No,Yes
+682,Female,47,28.3,Overweight,Yes,Yes,Yes,196,128,84,Drug B,133,134,124,152,84,No,Yes
+683,Female,31,26.8,Overweight,Yes,No,No,179,139,93,Placebo,137,137,134,126,54,Yes,Yes
+684,Female,73,23.1,Healthy Weight,Yes,Yes,Yes,222,137,75,Placebo,137,132,132,135,84,No,Yes
+685,Male,34,29.9,Obesity,Yes,No,Yes,223,115,90,Drug B,151,130,131,146,84,No,Yes
+686,Female,56,33,Obesity,Yes,Yes,No,207,98,86,Drug B,169,160,119,126,84,No,Yes
+687,Female,65,29.5,Overweight,Yes,Yes,No,180,116,54,Drug B,132,152,129,126,84,No,Yes
+688,Male,74,18.2,Under Weight,Yes,No,Yes,209,114,66,Drug A,155,148,133,136,84,No,Yes
+689,Female,66,31.6,Obesity,No,Yes,Yes,203,124,76,Drug A,161,141,119,120,84,No,Yes
+690,Male,68,25.8,Overweight,No,No,Yes,207,138,93,Drug B,138,149,138,128,84,No,Yes
+691,Male,55,28.1,Overweight,No,Yes,No,232,130,90,Drug A,149,148,150,124,84,No,No
+692,Male,47,28.5,Overweight,Yes,No,Yes,220,114,87,Drug A,160,159,144,120,84,No,Yes
+693,Male,52,25.7,Overweight,Yes,Yes,Yes,242,136,81,Drug B,147,138,128,129,84,No,Yes
+694,Female,58,30.1,Obesity,No,No,No,210,132,80,Drug B,154,137,130,152,84,No,Yes
+695,Female,35,28.8,Overweight,No,Yes,No,251,131,78,Placebo,149,134,142,102,32,Yes,No
+696,Male,62,30,Obesity,Yes,Yes,Yes,197,99,69,Placebo,143,136,135,136,67,Yes,Yes
+697,Female,43,35.5,Obesity,No,No,Yes,189,119,77,Drug B,148,137,125,122,84,No,Yes
+698,Female,56,28.7,Overweight,No,No,No,176,123,69,Drug A,173,155,118,127,84,No,No
+699,Male,50,26.8,Overweight,No,Yes,Yes,246,145,90,Drug A,160,112,141,119,84,No,Yes
+700,Female,45,17.2,Under Weight,Yes,Yes,Yes,177,141,75,Placebo,139,132,124,136,34,Yes,Yes
+701,Male,51,24.1,Healthy Weight,Yes,No,No,166,126,90,Drug B,146,125,136,135,6,Yes,Yes
+702,Male,33,35.5,Obesity,Yes,No,No,222,119,87,Drug B,166,159,143,121,84,No,Yes
+703,Male,38,27.5,Overweight,No,Yes,No,222,121,68,Drug B,154,137,147,146,8,Yes,Yes
+704,Female,63,32.2,Obesity,No,Yes,Yes,208,103,53,Placebo,142,127,119,128,84,No,No
+705,Female,76,25.6,Overweight,No,Yes,Yes,195,108,77,Drug A,161,129,146,132,84,No,Yes
+706,Male,63,28,Overweight,No,Yes,Yes,205,143,87,Placebo,148,150,143,130,84,No,No
+707,Female,42,26.9,Overweight,Yes,No,Yes,246,126,79,Placebo,137,162,132,128,84,No,Yes
+708,Male,54,25.3,Overweight,No,Yes,Yes,201,109,81,Drug B,156,139,135,131,84,No,Yes
+709,Female,54,25.5,Overweight,Yes,Yes,Yes,182,94,83,Drug A,168,141,140,120,21,Yes,Yes
+710,Female,55,30.1,Obesity,No,Yes,Yes,188,116,76,Drug A,155,129,142,142,21,Yes,Yes
+711,Female,49,25.2,Overweight,No,Yes,Yes,146,135,75,Placebo,152,156,116,136,84,No,Yes
+712,Male,33,17.8,Under Weight,Yes,Yes,Yes,226,132,73,Drug B,142,149,151,131,84,No,Yes
+713,Female,58,25.2,Overweight,Yes,Yes,No,168,104,81,Placebo,157,112,120,139,84,No,No
+714,Male,41,28.2,Overweight,No,Yes,Yes,241,135,91,Placebo,137,132,112,118,84,No,Yes
+715,Male,32,28.5,Overweight,No,No,No,242,115,88,Drug B,130,137,145,141,84,No,Yes
+716,Male,55,28.5,Overweight,Yes,Yes,Yes,228,120,76,Drug A,149,127,118,132,84,No,Yes
+717,Female,44,27.5,Overweight,No,No,Yes,168,127,73,Drug B,178,126,120,125,84,No,Yes
+718,Female,32,29.9,Obesity,Yes,Yes,No,177,92,83,Drug B,135,144,115,122,84,No,Yes
+719,Female,43,31.1,Obesity,Yes,Yes,Yes,172,135,66,Placebo,152,144,130,125,25,Yes,Yes
+720,Female,64,25.1,Overweight,No,No,No,213,141,72,Placebo,160,150,142,140,84,No,Yes
+721,Female,64,24.7,Healthy Weight,No,No,No,200,141,86,Placebo,163,145,138,141,84,No,Yes
+722,Female,39,32,Obesity,No,Yes,Yes,238,95,81,Drug B,150,159,128,146,84,No,Yes
+723,Female,34,19.3,Healthy Weight,Yes,No,No,221,101,85,Drug A,141,135,135,129,84,No,Yes
+724,Female,29,24.3,Healthy Weight,Yes,Yes,Yes,229,113,89,Placebo,149,114,134,122,84,No,Yes
+725,Male,52,27.8,Overweight,No,Yes,No,257,124,59,Drug A,173,140,135,145,84,No,No
+726,Female,68,19.5,Healthy Weight,No,Yes,No,210,119,71,Placebo,156,148,130,114,84,No,No
+727,Female,72,33.5,Obesity,No,Yes,No,181,110,51,Drug B,167,157,123,136,84,No,Yes
+728,Female,67,26,Overweight,Yes,Yes,No,215,143,75,Placebo,156,153,139,118,75,Yes,No
+729,Female,55,24.9,Overweight,No,Yes,No,190,145,79,Placebo,150,146,131,114,84,No,No
+730,Male,51,27.9,Overweight,Yes,No,Yes,209,101,69,Drug B,150,141,131,135,84,No,Yes
+731,Female,66,24.9,Overweight,No,Yes,Yes,115,107,79,Drug B,148,133,143,146,84,No,Yes
+732,Male,42,29.3,Overweight,Yes,Yes,Yes,178,108,83,Drug B,153,138,130,123,67,Yes,Yes
+733,Female,42,29.6,Overweight,No,No,No,183,120,82,Drug B,144,146,124,123,84,No,Yes
+734,Male,47,26,Overweight,No,No,Yes,204,90,90,Drug B,153,152,122,121,66,Yes,Yes
+735,Male,53,20.7,Healthy Weight,No,Yes,No,191,109,77,Drug B,152,131,109,123,84,No,No
+736,Female,65,23.6,Healthy Weight,Yes,No,No,196,112,80,Placebo,163,170,130,122,84,No,Yes
+737,Male,52,29.2,Overweight,No,No,Yes,158,122,74,Drug B,156,146,137,122,84,No,Yes
+738,Female,25,18.2,Under Weight,Yes,No,Yes,160,94,84,Placebo,162,129,120,124,84,No,Yes
+739,Male,63,18.5,Healthy Weight,No,Yes,No,210,117,110,Drug A,137,151,135,124,84,No,No
+740,Male,78,23.4,Healthy Weight,No,Yes,No,231,105,81,Drug A,151,141,142,136,84,No,Yes
+741,Female,72,22.3,Healthy Weight,No,No,No,256,103,82,Placebo,137,141,125,135,84,No,Yes
+742,Male,58,29.5,Overweight,Yes,Yes,No,198,94,72,Placebo,169,139,154,124,84,No,Yes
+743,Male,60,27.3,Overweight,No,Yes,Yes,169,134,73,Drug A,138,141,128,137,84,No,Yes
+744,Female,41,25.3,Overweight,No,Yes,No,152,124,93,Drug A,152,145,124,100,6,Yes,Yes
+745,Male,64,29.3,Overweight,Yes,Yes,Yes,192,122,89,Placebo,152,133,126,141,84,No,Yes
+746,Female,62,27.6,Overweight,No,Yes,Yes,188,121,104,Placebo,151,132,130,132,84,No,No
+747,Male,50,24.2,Healthy Weight,No,No,Yes,222,128,66,Drug A,147,138,137,126,84,No,Yes
+748,Female,66,26.9,Overweight,No,Yes,Yes,251,137,87,Drug B,155,142,127,135,84,No,Yes
+749,Female,61,28.6,Overweight,No,No,No,214,130,73,Drug B,138,136,137,118,84,No,No
+750,Female,49,27.4,Overweight,No,Yes,No,187,90,67,Drug B,135,144,143,124,84,No,Yes
+751,Female,71,23.4,Healthy Weight,Yes,No,Yes,217,128,81,Placebo,142,127,139,131,84,No,Yes
+752,Female,58,29.4,Overweight,No,Yes,Yes,222,120,80,Placebo,149,123,143,114,84,No,Yes
+753,Male,47,30.6,Obesity,No,No,No,152,116,86,Drug A,165,163,126,130,84,No,Yes
+754,Male,27,27.1,Overweight,No,Yes,Yes,191,122,77,Drug B,169,145,134,130,84,No,No
+755,Female,59,26.6,Overweight,Yes,No,No,194,106,87,Drug B,154,135,142,127,84,No,Yes
+756,Female,31,25.7,Overweight,Yes,No,Yes,176,171,74,Placebo,155,137,136,117,84,No,Yes
+757,Female,33,34.6,Obesity,Yes,Yes,Yes,208,126,78,Drug A,147,149,137,142,84,No,Yes
+758,Male,37,27.1,Overweight,Yes,No,Yes,190,132,72,Placebo,151,137,136,115,84,No,Yes
+759,Male,20,25.4,Overweight,No,No,No,180,109,103,Drug A,133,142,137,115,84,No,Yes
+760,Male,49,16,Under Weight,Yes,Yes,No,180,121,99,Drug B,153,137,135,124,84,No,Yes
+761,Male,36,19.7,Healthy Weight,No,No,Yes,196,133,72,Drug B,144,134,123,145,84,No,Yes
+762,Female,32,25.7,Overweight,Yes,Yes,No,207,101,85,Drug B,154,147,137,131,84,No,Yes
+763,Female,43,26.8,Overweight,Yes,Yes,Yes,209,115,79,Placebo,146,142,130,133,84,No,Yes
+764,Male,58,27.1,Overweight,Yes,No,Yes,192,104,87,Placebo,142,156,151,128,36,Yes,Yes
+765,Female,51,29.3,Overweight,Yes,No,Yes,201,127,80,Placebo,147,126,129,133,84,No,Yes
+766,Male,59,25.2,Overweight,Yes,No,No,208,123,70,Placebo,146,138,137,136,84,No,Yes
+767,Female,40,30.9,Obesity,Yes,Yes,No,154,99,78,Drug A,163,137,113,137,30,Yes,Yes
+768,Female,55,22.3,Healthy Weight,Yes,Yes,Yes,207,112,67,Placebo,153,127,128,144,84,No,Yes
+769,Male,73,21.2,Healthy Weight,No,No,Yes,233,118,63,Drug A,155,152,126,122,48,Yes,Yes
+770,Female,34,21.1,Healthy Weight,No,No,No,244,102,81,Placebo,135,139,149,128,73,Yes,Yes
+771,Male,50,29,Overweight,No,No,No,266,126,87,Drug B,168,123,133,134,84,No,No
+772,Male,64,25.7,Overweight,Yes,Yes,Yes,166,117,120,Placebo,152,133,137,138,84,No,Yes
+773,Female,54,29.2,Overweight,No,Yes,Yes,189,138,88,Drug B,140,127,138,127,84,No,Yes
+774,Male,73,24.9,Overweight,No,No,Yes,256,112,84,Drug A,154,152,129,137,84,No,Yes
+775,Female,70,23.6,Healthy Weight,No,No,No,158,122,92,Drug B,160,171,138,125,42,Yes,Yes
+776,Female,41,24.5,Healthy Weight,No,No,No,174,102,60,Drug B,133,132,152,127,84,No,Yes
+777,Male,58,18.6,Healthy Weight,Yes,Yes,Yes,212,127,83,Placebo,170,139,142,140,84,No,Yes
+778,Female,36,21.3,Healthy Weight,Yes,Yes,No,204,115,103,Drug B,148,143,143,111,84,No,Yes
+779,Female,44,20.2,Healthy Weight,No,No,No,232,91,86,Placebo,163,173,126,132,63,Yes,No
+780,Female,65,30.2,Obesity,No,No,No,191,120,66,Drug A,151,112,137,139,84,No,No
+781,Female,49,23.6,Healthy Weight,No,No,No,161,125,62,Placebo,146,134,138,127,70,Yes,No
+782,Female,56,29.2,Overweight,Yes,Yes,No,231,130,92,Drug A,128,126,128,136,84,No,No
+783,Female,63,32.1,Obesity,Yes,Yes,Yes,211,127,81,Placebo,137,137,136,123,84,No,Yes
+784,Male,34,25.2,Overweight,Yes,No,Yes,162,119,90,Drug A,150,137,157,132,84,No,Yes
+785,Male,41,27.1,Overweight,Yes,Yes,No,208,139,78,Drug B,160,131,124,130,26,Yes,Yes
+786,Male,48,22.7,Healthy Weight,Yes,No,Yes,229,100,120,Placebo,167,143,123,117,38,Yes,Yes
+787,Female,41,26.2,Overweight,Yes,Yes,No,182,127,75,Drug A,167,169,139,128,15,Yes,Yes
+788,Male,49,27.2,Overweight,No,Yes,No,200,123,91,Drug B,136,150,124,122,48,Yes,No
+789,Female,21,23,Healthy Weight,Yes,Yes,No,198,83,68,Placebo,156,125,141,126,84,No,Yes
+790,Male,34,36.7,Obesity,No,Yes,No,224,128,65,Drug B,138,131,121,140,84,No,No
+791,Male,52,24.2,Healthy Weight,Yes,No,No,215,115,67,Drug A,148,143,135,124,84,No,Yes
+792,Male,24,26.3,Overweight,No,No,No,143,124,88,Drug A,161,133,150,130,84,No,No
+793,Male,50,28.6,Overweight,No,No,No,176,119,78,Drug B,160,144,133,131,84,No,Yes
+794,Male,53,25.9,Overweight,Yes,Yes,No,186,121,89,Drug B,140,149,134,128,79,Yes,No
+795,Male,29,23.4,Healthy Weight,Yes,Yes,Yes,149,97,64,Placebo,145,145,150,138,84,No,Yes
+796,Female,62,30.2,Obesity,Yes,No,Yes,161,101,68,Drug A,138,138,157,130,80,Yes,Yes
+797,Male,37,32.5,Obesity,Yes,No,Yes,187,106,82,Placebo,154,132,162,132,84,No,Yes
+798,Female,53,25.9,Overweight,No,No,No,236,115,90,Drug A,131,125,131,121,84,No,Yes
+799,Female,48,25.6,Overweight,No,No,No,183,114,92,Placebo,168,151,142,124,24,Yes,Yes
+800,Female,67,30.1,Obesity,Yes,No,Yes,214,129,89,Drug B,177,139,140,135,84,No,Yes
+801,Female,61,21.4,Healthy Weight,Yes,Yes,Yes,248,108,89,Drug A,145,149,149,142,84,No,Yes
+802,Female,38,35.3,Obesity,No,Yes,Yes,203,143,75,Drug B,159,167,137,125,84,No,Yes
+803,Male,63,23.6,Healthy Weight,Yes,Yes,No,212,120,80,Drug B,150,163,137,108,84,No,Yes
+804,Female,82,20.2,Healthy Weight,Yes,No,No,228,115,75,Placebo,168,134,152,122,84,No,Yes
+805,Female,48,24.6,Healthy Weight,No,No,No,222,136,74,Drug A,157,147,137,121,84,No,No
+806,Male,68,26.6,Overweight,Yes,Yes,Yes,248,112,80,Placebo,152,132,143,142,84,No,Yes
+807,Female,60,32.5,Obesity,No,Yes,No,208,127,79,Drug A,128,148,140,131,84,No,No
+808,Female,46,29.6,Overweight,No,No,Yes,158,94,90,Drug B,163,139,135,146,84,No,Yes
+809,Male,70,26.6,Overweight,Yes,No,No,191,106,74,Drug B,146,143,129,134,84,No,Yes
+810,Female,48,22.5,Healthy Weight,No,No,No,215,112,75,Placebo,148,154,114,135,84,No,No
+811,Male,69,25.3,Overweight,No,No,Yes,166,125,91,Drug A,148,139,149,123,84,No,Yes
+812,Female,61,36.2,Obesity,No,Yes,Yes,219,115,79,Drug B,163,135,117,130,84,No,Yes
+813,Male,61,18.6,Healthy Weight,No,Yes,Yes,195,109,90,Placebo,136,139,129,129,84,No,Yes
+814,Male,74,30.5,Obesity,Yes,No,No,199,134,83,Placebo,143,141,131,129,84,No,Yes
+815,Male,52,23.9,Healthy Weight,Yes,Yes,Yes,240,108,84,Placebo,168,160,148,127,10,Yes,Yes
+816,Male,58,32.7,Obesity,No,Yes,No,188,131,87,Drug A,166,127,136,149,48,Yes,No
+817,Female,61,21.4,Healthy Weight,No,No,Yes,190,129,84,Drug B,164,170,145,145,84,No,Yes
+818,Female,38,26.6,Overweight,Yes,Yes,Yes,151,106,76,Drug B,170,131,132,121,84,No,Yes
+819,Female,61,21.6,Healthy Weight,No,Yes,Yes,197,123,71,Drug B,152,142,153,132,40,Yes,Yes
+820,Male,64,29.6,Overweight,Yes,No,No,162,105,80,Drug A,143,115,140,142,84,No,Yes
+821,Male,41,31.9,Obesity,Yes,No,Yes,211,135,62,Drug A,157,132,141,141,84,No,Yes
+822,Female,31,33.8,Obesity,No,No,Yes,141,134,96,Drug B,163,149,145,121,84,No,Yes
+823,Female,47,29.2,Overweight,No,Yes,Yes,201,114,77,Drug B,179,146,119,144,84,No,Yes
+824,Female,51,33.4,Obesity,No,Yes,No,229,152,88,Drug A,126,145,135,123,84,No,Yes
+825,Female,40,31,Obesity,Yes,Yes,Yes,175,123,58,Drug A,153,134,137,131,84,No,Yes
+826,Female,36,25.5,Overweight,Yes,No,Yes,257,128,76,Drug A,158,118,127,132,58,Yes,Yes
+827,Male,60,27.9,Overweight,No,No,Yes,203,126,97,Placebo,149,127,135,111,84,No,Yes
+828,Male,36,22.1,Healthy Weight,No,No,No,241,133,85,Drug A,131,137,127,129,22,Yes,Yes
+829,Male,54,25.3,Overweight,No,Yes,No,143,96,72,Drug A,159,147,137,109,84,No,Yes
+830,Male,55,30.9,Obesity,Yes,Yes,No,148,126,81,Placebo,141,150,115,110,84,No,Yes
+831,Female,67,28.2,Overweight,Yes,No,No,241,98,85,Drug B,156,136,138,133,84,No,Yes
+832,Male,50,27.8,Overweight,Yes,No,No,167,129,87,Drug B,161,138,128,133,84,No,Yes
+833,Male,20,21.8,Healthy Weight,Yes,Yes,No,237,118,70,Drug A,165,138,145,140,84,No,Yes
+834,Female,48,22.9,Healthy Weight,Yes,Yes,No,240,135,83,Drug A,163,158,135,123,84,No,Yes
+835,Male,74,27.6,Overweight,Yes,No,No,187,135,81,Drug B,141,131,133,122,84,No,Yes
+836,Male,58,22,Healthy Weight,Yes,No,No,161,125,64,Placebo,135,138,145,138,84,No,Yes
+837,Male,25,28.2,Overweight,Yes,Yes,Yes,172,109,76,Drug B,166,141,118,145,27,Yes,Yes
+838,Female,52,21.5,Healthy Weight,Yes,No,No,140,124,84,Drug B,164,124,129,138,84,No,Yes
+839,Male,34,33.3,Obesity,Yes,No,Yes,202,159,81,Drug A,147,129,143,132,84,No,Yes
+840,Female,19,27.8,Overweight,Yes,No,No,191,120,74,Drug A,159,142,142,129,84,No,Yes
+841,Female,62,23.2,Healthy Weight,Yes,No,Yes,174,131,84,Placebo,140,145,139,146,84,No,Yes
+842,Female,21,27,Overweight,No,No,Yes,212,118,86,Drug A,148,154,138,105,84,No,Yes
+843,Female,45,27.5,Overweight,Yes,Yes,Yes,192,118,87,Drug A,147,157,144,128,84,No,Yes
+844,Male,41,27,Overweight,Yes,Yes,No,258,111,73,Drug A,159,130,137,119,84,No,No
+845,Male,36,21.9,Healthy Weight,No,Yes,Yes,224,144,80,Drug B,168,121,115,138,84,No,No
+846,Male,25,22.8,Healthy Weight,Yes,Yes,No,218,128,91,Drug B,145,117,133,120,5,Yes,No
+847,Male,56,27.2,Overweight,No,Yes,Yes,211,142,120,Placebo,150,153,145,133,84,No,Yes
+848,Female,24,32.6,Obesity,Yes,No,No,179,117,76,Drug A,170,144,143,132,84,No,Yes
+849,Female,55,30.3,Obesity,No,No,Yes,155,126,78,Drug A,146,138,128,131,84,No,Yes
+850,Female,34,23.5,Healthy Weight,Yes,No,Yes,183,143,78,Placebo,119,136,145,111,84,No,Yes
+851,Male,58,29.3,Overweight,No,No,No,201,106,90,Placebo,156,159,131,132,84,No,No
+852,Female,61,25.8,Overweight,Yes,No,Yes,200,123,66,Drug B,139,154,139,125,84,No,Yes
+853,Male,54,27.2,Overweight,No,No,No,181,84,92,Placebo,138,128,145,123,84,No,Yes
+854,Male,19,27,Overweight,Yes,No,No,166,122,91,Drug B,167,123,139,118,84,No,Yes
+855,Male,28,36.3,Obesity,No,No,Yes,162,104,77,Drug B,179,153,128,119,84,No,Yes
+856,Female,82,21.3,Healthy Weight,No,No,No,146,112,86,Placebo,138,147,144,122,84,No,Yes
+857,Male,74,26.4,Overweight,No,Yes,Yes,175,95,77,Drug A,162,134,151,142,84,No,Yes
+858,Male,50,18.9,Healthy Weight,No,Yes,No,182,126,88,Drug A,149,145,125,137,84,No,Yes
+859,Female,64,28.4,Overweight,Yes,No,Yes,180,134,70,Drug B,152,116,133,133,84,No,Yes
+860,Male,32,30.4,Obesity,Yes,Yes,Yes,228,126,102,Drug B,165,132,146,147,84,No,Yes
+861,Female,60,31.8,Obesity,Yes,No,No,211,121,79,Drug A,153,145,126,146,84,No,Yes
+862,Male,38,18.3,Under Weight,No,No,No,170,98,65,Drug A,140,139,116,139,84,No,Yes
+863,Male,37,27.7,Overweight,Yes,Yes,No,252,200,75,Placebo,144,125,130,118,84,No,No
+864,Female,51,32.4,Obesity,Yes,No,No,176,125,66,Drug A,158,152,147,144,84,No,Yes
+865,Male,60,24.3,Healthy Weight,Yes,No,Yes,169,154,92,Placebo,122,154,120,128,84,No,Yes
+866,Female,41,25.2,Overweight,No,Yes,No,207,115,52,Drug A,163,129,132,128,35,Yes,Yes
+867,Female,41,25.9,Overweight,Yes,Yes,Yes,222,152,75,Placebo,131,138,146,132,84,No,Yes
+868,Female,65,27.5,Overweight,Yes,No,No,192,113,73,Drug B,150,149,136,131,84,No,Yes
+869,Female,75,28.7,Overweight,No,Yes,No,231,117,69,Drug A,148,150,141,125,84,No,Yes
+870,Male,51,31.3,Obesity,No,No,Yes,192,122,85,Drug B,166,134,153,137,84,No,Yes
+871,Female,31,25.6,Overweight,No,No,Yes,187,135,83,Placebo,152,129,145,125,84,No,Yes
+872,Female,48,26.8,Overweight,No,Yes,Yes,259,153,71,Placebo,151,144,142,124,66,Yes,Yes
+873,Female,59,36,Obesity,Yes,No,Yes,198,131,67,Drug A,158,117,140,127,56,Yes,Yes
+874,Male,31,27.7,Overweight,No,No,No,206,113,75,Placebo,140,129,122,122,84,No,Yes
+875,Male,39,26.8,Overweight,Yes,No,No,186,111,77,Drug A,148,149,144,132,84,No,Yes
+876,Female,68,20.6,Healthy Weight,Yes,Yes,No,188,128,100,Placebo,164,120,141,129,84,No,Yes
+877,Male,80,26,Overweight,No,Yes,No,179,106,82,Drug B,158,126,139,127,84,No,No
+878,Female,43,26,Overweight,Yes,No,No,226,120,84,Drug A,158,136,121,112,84,No,Yes
+879,Male,52,23.7,Healthy Weight,Yes,Yes,Yes,148,100,74,Drug B,133,119,137,133,84,No,Yes
+880,Male,55,23.3,Healthy Weight,Yes,Yes,No,177,139,81,Drug A,143,146,149,139,84,No,Yes
+881,Female,49,23.1,Healthy Weight,No,No,No,179,123,62,Drug A,165,128,128,139,84,No,Yes
+882,Male,63,31.5,Obesity,Yes,No,No,176,109,89,Placebo,129,138,155,124,84,No,Yes
+883,Female,59,30.2,Obesity,Yes,Yes,Yes,212,115,53,Placebo,166,148,129,120,84,No,Yes
+884,Female,50,24.6,Healthy Weight,No,No,Yes,216,116,76,Drug B,140,139,148,133,84,No,Yes
+885,Female,53,19.3,Healthy Weight,Yes,Yes,No,195,128,75,Drug A,165,138,142,113,84,No,Yes
+886,Male,38,22.6,Healthy Weight,Yes,Yes,Yes,227,129,80,Placebo,148,160,153,142,37,Yes,Yes
+887,Female,50,24.2,Healthy Weight,Yes,Yes,No,198,121,70,Placebo,155,144,135,120,84,No,Yes
+888,Male,58,26.4,Overweight,No,No,No,197,103,70,Drug A,160,147,132,134,84,No,Yes
+889,Male,32,23.3,Healthy Weight,Yes,Yes,No,206,124,92,Drug A,142,146,154,127,84,No,Yes
+890,Female,52,34,Obesity,Yes,No,No,250,111,93,Drug A,146,147,159,106,84,No,Yes
+891,Male,33,24.9,Overweight,Yes,Yes,No,130,111,97,Drug A,145,156,139,133,84,No,Yes
+892,Male,68,21.1,Healthy Weight,No,Yes,No,152,105,55,Drug B,184,139,137,119,84,No,No
+893,Male,40,25.4,Overweight,No,Yes,Yes,180,142,93,Drug B,152,143,143,139,84,No,No
+894,Male,38,22,Healthy Weight,No,No,Yes,222,112,78,Placebo,156,164,128,105,84,No,Yes
+895,Male,37,26.6,Overweight,No,No,No,198,146,78,Drug B,146,134,140,129,33,Yes,Yes
+896,Male,58,26.9,Overweight,No,Yes,Yes,195,84,81,Drug B,147,155,124,119,84,No,Yes
+897,Female,45,27.4,Overweight,No,Yes,Yes,187,124,71,Placebo,167,133,132,141,84,No,No
+898,Female,41,19.5,Healthy Weight,No,Yes,No,210,132,81,Drug A,146,161,144,123,84,No,No
+899,Female,28,26.9,Overweight,Yes,No,No,350,128,62,Drug B,150,132,127,139,84,No,Yes
+900,Female,71,27.2,Overweight,No,Yes,Yes,194,123,72,Drug B,155,130,144,125,2,Yes,Yes
+901,Female,60,20.3,Healthy Weight,No,Yes,Yes,209,84,98,Drug B,145,152,141,131,30,Yes,Yes
+902,Female,55,29.8,Overweight,Yes,No,Yes,181,122,79,Placebo,174,152,151,145,84,No,Yes
+903,Male,44,29.1,Overweight,No,No,Yes,218,133,77,Placebo,133,147,159,123,84,No,Yes
+904,Female,19,35.2,Obesity,Yes,Yes,No,246,135,83,Drug A,174,143,129,148,84,No,Yes
+905,Male,42,26.6,Overweight,Yes,No,No,197,109,79,Drug A,146,143,139,140,84,No,Yes
+906,Female,54,26.2,Overweight,No,No,Yes,171,123,78,Drug A,166,165,152,143,84,No,Yes
+907,Male,38,26.4,Overweight,Yes,No,Yes,222,106,79,Placebo,126,123,137,108,84,No,Yes
+908,Female,33,26.3,Overweight,Yes,Yes,Yes,163,200,93,Drug B,161,128,128,128,84,No,Yes
+909,Male,69,18.6,Healthy Weight,No,Yes,No,162,114,88,Drug A,161,125,124,115,84,No,No
+910,Male,25,19.3,Healthy Weight,No,No,No,180,112,79,Drug A,135,152,150,138,84,No,No
+911,Male,35,25.7,Overweight,No,No,Yes,203,127,92,Drug B,141,137,164,142,84,No,Yes
+912,Male,35,23.7,Healthy Weight,No,No,No,192,130,83,Drug B,152,138,123,124,84,No,Yes
+913,Male,37,26.2,Overweight,No,Yes,No,149,125,79,Placebo,164,161,136,125,84,No,Yes
+914,Male,63,17.6,Under Weight,Yes,No,No,180,114,73,Drug A,141,133,118,114,84,No,Yes
+915,Female,25,20,Healthy Weight,Yes,Yes,No,223,126,87,Drug B,147,164,136,138,84,No,Yes
+916,Female,47,21.6,Healthy Weight,No,Yes,No,225,113,86,Drug A,169,123,132,145,84,No,No
+917,Female,44,29.9,Obesity,Yes,No,No,214,145,88,Drug A,136,156,135,113,84,No,Yes
+918,Female,70,21.6,Healthy Weight,No,Yes,Yes,211,118,66,Drug A,161,144,167,112,84,No,Yes
+919,Female,63,22.8,Healthy Weight,No,No,Yes,208,111,85,Placebo,155,135,120,141,84,No,Yes
+920,Female,64,24.7,Healthy Weight,No,Yes,No,224,121,71,Placebo,142,156,155,134,84,No,No
+921,Male,34,26.6,Overweight,No,Yes,Yes,217,125,82,Drug B,159,160,128,132,84,No,No
+922,Male,30,35.2,Obesity,No,Yes,No,221,129,75,Drug B,153,120,126,124,84,No,No
+923,Female,64,21.5,Healthy Weight,No,No,No,180,121,82,Drug B,167,181,136,133,84,No,No
+924,Male,52,24.8,Healthy Weight,Yes,No,No,200,106,72,Drug B,143,171,149,125,84,No,Yes
+925,Female,23,23.9,Healthy Weight,No,Yes,No,145,123,52,Placebo,129,134,131,150,67,Yes,No
+926,Female,57,32,Obesity,No,No,No,136,131,85,Drug A,163,139,124,126,84,No,No
+927,Female,43,22.9,Healthy Weight,Yes,No,No,196,128,90,Drug B,143,132,136,99,84,No,Yes
+928,Male,44,25.7,Overweight,Yes,Yes,Yes,174,126,100,Drug A,151,139,113,135,84,No,Yes
+929,Female,69,29.1,Overweight,No,Yes,Yes,180,126,102,Drug B,171,149,119,117,84,No,Yes
+930,Male,43,21.8,Healthy Weight,Yes,Yes,Yes,191,107,81,Drug A,147,141,147,138,84,No,Yes
+931,Female,46,32.6,Obesity,Yes,No,Yes,219,132,67,Drug B,169,142,140,115,84,No,Yes
+932,Female,41,28.7,Overweight,No,Yes,No,213,112,80,Placebo,137,158,111,127,36,Yes,Yes
+933,Female,55,21.7,Healthy Weight,Yes,Yes,Yes,235,165,86,Drug B,161,114,142,134,84,No,Yes
+934,Male,57,27.8,Overweight,No,No,No,149,102,73,Placebo,153,134,110,128,54,Yes,No
+935,Female,61,25.1,Overweight,Yes,Yes,Yes,214,111,87,Drug A,141,142,130,111,84,No,Yes
+936,Female,50,27.3,Overweight,No,Yes,Yes,230,129,70,Drug A,135,131,138,116,84,No,Yes
+937,Male,43,25.6,Overweight,No,Yes,Yes,234,119,73,Drug B,151,153,119,121,84,No,Yes
+938,Female,65,20.6,Healthy Weight,No,Yes,Yes,188,135,95,Placebo,153,135,148,129,55,Yes,Yes
+939,Male,65,23.9,Healthy Weight,No,No,Yes,211,137,91,Placebo,156,154,128,143,84,No,Yes
+940,Male,59,25,Overweight,No,No,No,205,147,66,Placebo,144,150,147,132,22,Yes,Yes
